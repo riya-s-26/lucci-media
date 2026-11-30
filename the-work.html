@@ -28,7 +28,159 @@
     rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css?v=39.0">
-  <link rel="stylesheet" href="the-work.css?v=1.0">
+  <link rel="stylesheet" href="the-work.css?v=7.0">
+  <style id="work-gallery-seamless">
+    /* Strictly scoped zero-gap & edge-to-edge touching rules for The Work gallery */
+    :root {
+      --marquee-gap: 0px !important;
+    }
+    .the-work-page .work-marquee-container,
+    .the-work-page .work-marquee-container * {
+      box-sizing: border-box !important;
+    }
+    .the-work-page .work-marquee-container {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0 !important;
+      row-gap: 0 !important;
+      column-gap: 0 !important;
+      grid-gap: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      border-style: none !important;
+      outline: none !important;
+      box-shadow: none !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      overflow: hidden !important;
+      position: relative !important;
+      background: transparent !important;
+      mask-image: none !important;
+      -webkit-mask-image: none !important;
+    }
+    .the-work-page .work-marquee-row {
+      display: flex !important;
+      overflow: hidden !important;
+      width: 100% !important;
+      position: relative !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      border-style: none !important;
+      gap: 0 !important;
+      row-gap: 0 !important;
+      column-gap: 0 !important;
+      grid-gap: 0 !important;
+      line-height: 0 !important;
+      font-size: 0 !important;
+      background: transparent !important;
+    }
+    .the-work-page .work-marquee-track {
+      display: flex !important;
+      gap: 0 !important;
+      row-gap: 0 !important;
+      column-gap: 0 !important;
+      grid-gap: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      border-style: none !important;
+      width: max-content !important;
+      line-height: 0 !important;
+      font-size: 0 !important;
+      background: transparent !important;
+    }
+    .the-work-page .work-marquee-group {
+      display: flex !important;
+      gap: 0 !important;
+      row-gap: 0 !important;
+      column-gap: 0 !important;
+      grid-gap: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      border-style: none !important;
+      flex-shrink: 0 !important;
+      line-height: 0 !important;
+      font-size: 0 !important;
+      background: transparent !important;
+      will-change: transform;
+    }
+    .the-work-page .work-marquee-item {
+      height: clamp(250px, 22vw, 320px) !important;
+      flex-shrink: 0 !important;
+      flex-grow: 0 !important;
+      overflow: hidden !important;
+      background: transparent !important;
+      border: 0 !important;
+      border-style: none !important;
+      outline: none !important;
+      box-shadow: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      position: relative !important;
+      display: block !important;
+      line-height: 0 !important;
+      font-size: 0 !important;
+    }
+    .the-work-page .work-marquee-item.is-portrait {
+      aspect-ratio: 2 / 3 !important;
+      width: calc(clamp(250px, 22vw, 320px) * 2 / 3) !important;
+    }
+    .the-work-page .work-marquee-item.is-landscape {
+      aspect-ratio: 3 / 2 !important;
+      width: calc(clamp(250px, 22vw, 320px) * 3 / 2) !important;
+    }
+    .the-work-page .work-marquee-item img {
+      width: 100% !important;
+      height: 100% !important;
+      max-width: none !important;
+      min-width: 100% !important;
+      max-height: none !important;
+      min-height: 100% !important;
+      object-fit: cover !important;
+      object-position: center !important;
+      display: block !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      border-style: none !important;
+      outline: none !important;
+      box-shadow: none !important;
+      pointer-events: none;
+      transition: transform 0.45s ease;
+    }
+    .the-work-page .work-marquee-item:hover img {
+      transform: scale(1.03);
+    }
+    @media (max-width: 1024px) {
+      .the-work-page .work-marquee-item {
+        height: clamp(200px, 24vw, 260px) !important;
+      }
+      .the-work-page .work-marquee-item.is-portrait {
+        aspect-ratio: 2 / 3 !important;
+        width: calc(clamp(200px, 24vw, 260px) * 2 / 3) !important;
+      }
+      .the-work-page .work-marquee-item.is-landscape {
+        aspect-ratio: 3 / 2 !important;
+        width: calc(clamp(200px, 24vw, 260px) * 3 / 2) !important;
+      }
+    }
+    @media (max-width: 768px) {
+      .the-work-page .work-marquee-item {
+        height: clamp(170px, 36vw, 215px) !important;
+      }
+      .the-work-page .work-marquee-item.is-portrait {
+        aspect-ratio: 2 / 3 !important;
+        width: calc(clamp(170px, 36vw, 215px) * 2 / 3) !important;
+      }
+      .the-work-page .work-marquee-item.is-landscape {
+        aspect-ratio: 3 / 2 !important;
+        width: calc(clamp(170px, 36vw, 215px) * 3 / 2) !important;
+      }
+    }
+  </style>
   <script>document.documentElement.classList.add('js');</script>
   <script src="assets/vendor/lenis.min.js"></script>
   <script src="script.js?v=26.0" defer></script>
@@ -189,15 +341,15 @@
             your brand.</p>
         </div>
 
-        <!-- Video Player & Interactive Playlist Stage -->
+        <!-- Video Player & Interactive Playlist Stage (Vertical 9:16 Reels Format) -->
         <div class="work-video-stage">
-          <!-- Left: Large Main Video Player -->
+          <!-- Left: Vertical 9:16 Instagram Reels Video Player -->
           <div class="work-video-player-container">
             <div class="work-video-wrapper">
               <video id="work-main-video" class="work-main-video" controls playsinline muted loop preload="auto"
+                src="assets/work/ee6e05451db64cb48028fb98795e3710.mp4"
                 poster="assets/work/video_dropbox_work_poster.jpg" data-active-src="assets/work/ee6e05451db64cb48028fb98795e3710.mp4">
                 <source src="assets/work/ee6e05451db64cb48028fb98795e3710.mp4" type="video/mp4">
-                <source src="assets/work/ee6e05451db64cb48028fb98795e3710.MOV" type="video/quicktime">
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -206,12 +358,12 @@
           <!-- Right: Vertical Video Playlist -->
           <div class="work-video-playlist" role="listbox" aria-label="Featured videos playlist">
 
-            <!-- Item 1: On-Site Video Production (Dropbox Work Folder - Active Default) -->
+            <!-- Item 1: On-Site Video Production -->
             <div class="work-playlist-item is-active" role="option" aria-selected="true" tabindex="0"
               data-video-src="assets/work/ee6e05451db64cb48028fb98795e3710.mp4"
               data-poster="assets/work/video_dropbox_work_poster.jpg">
               <div class="work-playlist-thumb">
-                <img src="assets/work/video_dropbox_work_thumb.jpg" alt="On-Site Video Production thumbnail" width="160" height="100" loading="lazy">
+                <img src="assets/work/video_dropbox_work_thumb_reels.jpg" alt="On-Site Video Production thumbnail" width="270" height="480" loading="lazy">
               </div>
               <div class="work-playlist-info">
                 <h3 class="work-playlist-title">On-Site Video Production</h3>
@@ -224,16 +376,304 @@
               </div>
             </div>
 
-            <!-- Item 2: Studio Showcase Production (Dropbox Studio Folder) -->
+            <!-- Item 2: ACKAVE V2-1 -->
             <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
-              data-video-src="assets/work/studio_shoot.mp4"
-              data-poster="assets/work/video_dropbox_studio_poster.jpg">
+              data-video-src="assets/work/reel_01_ackave_v2_1.mp4"
+              data-poster="assets/work/poster_01_ackave_v2_1.jpg">
               <div class="work-playlist-thumb">
-                <img src="assets/work/video_dropbox_studio_thumb.jpg" alt="Studio Showcase Production thumbnail" width="160" height="100" loading="lazy">
+                <img src="assets/work/thumb_01_ackave_v2_1.jpg" alt="ACKAVE V2-1 thumbnail" width="270" height="480" loading="lazy">
               </div>
               <div class="work-playlist-info">
-                <h3 class="work-playlist-title">Studio Showcase Production</h3>
+                <h3 class="work-playlist-title">ACKAVE V2-1</h3>
+                <span class="work-playlist-duration">00:20</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 3: FP -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_02_fp.mp4"
+              data-poster="assets/work/poster_02_fp.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_02_fp.jpg" alt="FP thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">FP</h3>
+                <span class="work-playlist-duration">00:36</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 4: Hydrafacial ASMR -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_03_hydrafacial_asmr.mp4"
+              data-poster="assets/work/poster_03_hydrafacial_asmr.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_03_hydrafacial_asmr.jpg" alt="Hydrafacial ASMR thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">Hydrafacial ASMR</h3>
+                <span class="work-playlist-duration">00:19</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 5: LASER -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_04_laser.mp4"
+              data-poster="assets/work/poster_04_laser.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_04_laser.jpg" alt="LASER thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">LASER</h3>
+                <span class="work-playlist-duration">00:16</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 6: RF -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_05_rf.mp4"
+              data-poster="assets/work/poster_05_rf.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_05_rf.jpg" alt="RF thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">RF</h3>
+                <span class="work-playlist-duration">00:39</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 7: TALKING HEAD (TATIANA) -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_06_talking_head_tatiana.mp4"
+              data-poster="assets/work/poster_06_talking_head_tatiana.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_06_talking_head_tatiana.jpg" alt="TALKING HEAD (TATIANA) thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">TALKING HEAD (TATIANA)</h3>
+                <span class="work-playlist-duration">00:51</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 8: The best part (i cant find a good audio!) -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_07_the_best_part_i_cant_find_a_good_audio.mp4"
+              data-poster="assets/work/poster_07_the_best_part_i_cant_find_a_good_audio.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_07_the_best_part_i_cant_find_a_good_audio.jpg" alt="The best part (i cant find a good audio!) thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">The best part (i cant find a good audio!)</h3>
+                <span class="work-playlist-duration">00:20</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 9: consult -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_08_consult.mp4"
+              data-poster="assets/work/poster_08_consult.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_08_consult.jpg" alt="consult thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">consult</h3>
+                <span class="work-playlist-duration">01:02</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 10: copy 05B917D4-E1A1-4DFA-B95A-31C34B620A1A -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_09_copy_05b917d4_e1a1_4dfa_b95a_31c34b620a1a.mp4"
+              data-poster="assets/work/poster_09_copy_05b917d4_e1a1_4dfa_b95a_31c34b620a1a.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_09_copy_05b917d4_e1a1_4dfa_b95a_31c34b620a1a.jpg" alt="copy 05B917D4-E1A1-4DFA-B95A-31C34B620A1A thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">copy 05B917D4-E1A1-4DFA-B95A-31C34B620A1A</h3>
                 <span class="work-playlist-duration">00:23</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 11: copy 316E163E-FCD6-4782-A4AB-AB872C086D60 -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_10_copy_316e163e_fcd6_4782_a4ab_ab872c086d60.mp4"
+              data-poster="assets/work/poster_10_copy_316e163e_fcd6_4782_a4ab_ab872c086d60.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_10_copy_316e163e_fcd6_4782_a4ab_ab872c086d60.jpg" alt="copy 316E163E-FCD6-4782-A4AB-AB872C086D60 thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">copy 316E163E-FCD6-4782-A4AB-AB872C086D60</h3>
+                <span class="work-playlist-duration">00:11</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 12: copy 7986B2F9-FDA4-4D9C-AF0D-EEA46631B88A -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_11_copy_7986b2f9_fda4_4d9c_af0d_eea46631b88a.mp4"
+              data-poster="assets/work/poster_11_copy_7986b2f9_fda4_4d9c_af0d_eea46631b88a.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_11_copy_7986b2f9_fda4_4d9c_af0d_eea46631b88a.jpg" alt="copy 7986B2F9-FDA4-4D9C-AF0D-EEA46631B88A thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">copy 7986B2F9-FDA4-4D9C-AF0D-EEA46631B88A</h3>
+                <span class="work-playlist-duration">00:41</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 13: copy 83FE91D4-D910-4C35-8BAB-C1E5B22BEFC3 -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_12_copy_83fe91d4_d910_4c35_8bab_c1e5b22befc3.mp4"
+              data-poster="assets/work/poster_12_copy_83fe91d4_d910_4c35_8bab_c1e5b22befc3.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_12_copy_83fe91d4_d910_4c35_8bab_c1e5b22befc3.jpg" alt="copy 83FE91D4-D910-4C35-8BAB-C1E5B22BEFC3 thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">copy 83FE91D4-D910-4C35-8BAB-C1E5B22BEFC3</h3>
+                <span class="work-playlist-duration">00:05</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 14: copy A8654032-9F51-4376-B351-F874AB6658B3 -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_13_copy_a8654032_9f51_4376_b351_f874ab6658b3.mp4"
+              data-poster="assets/work/poster_13_copy_a8654032_9f51_4376_b351_f874ab6658b3.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_13_copy_a8654032_9f51_4376_b351_f874ab6658b3.jpg" alt="copy A8654032-9F51-4376-B351-F874AB6658B3 thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">copy A8654032-9F51-4376-B351-F874AB6658B3</h3>
+                <span class="work-playlist-duration">00:18</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 15: copy DA82FAEC-53E5-461C-B759-A70059D39C0B -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_14_copy_da82faec_53e5_461c_b759_a70059d39c0b.mp4"
+              data-poster="assets/work/poster_14_copy_da82faec_53e5_461c_b759_a70059d39c0b.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_14_copy_da82faec_53e5_461c_b759_a70059d39c0b.jpg" alt="copy DA82FAEC-53E5-461C-B759-A70059D39C0B thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">copy DA82FAEC-53E5-461C-B759-A70059D39C0B</h3>
+                <span class="work-playlist-duration">00:06</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 16: interior model service -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_15_interior_model_service.mp4"
+              data-poster="assets/work/poster_15_interior_model_service.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_15_interior_model_service.jpg" alt="interior model service thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">interior model service</h3>
+                <span class="work-playlist-duration">00:16</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 17: product vs treatment -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_16_product_vs_treatment.mp4"
+              data-poster="assets/work/poster_16_product_vs_treatment.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_16_product_vs_treatment.jpg" alt="product vs treatment thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">product vs treatment</h3>
+                <span class="work-playlist-duration">00:07</span>
+              </div>
+              <div class="work-playlist-arrow" aria-hidden="true">
+                <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Item 18: split screen -->
+            <div class="work-playlist-item" role="option" aria-selected="false" tabindex="0"
+              data-video-src="assets/work/reel_17_split_screen.mp4"
+              data-poster="assets/work/poster_17_split_screen.jpg">
+              <div class="work-playlist-thumb">
+                <img src="assets/work/thumb_17_split_screen.jpg" alt="split screen thumbnail" width="270" height="480" loading="lazy">
+              </div>
+              <div class="work-playlist-info">
+                <h3 class="work-playlist-title">split screen</h3>
+                <span class="work-playlist-duration">00:04</span>
               </div>
               <div class="work-playlist-arrow" aria-hidden="true">
                 <svg viewBox="0 0 10 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -617,6 +1057,11 @@
           mainVideo.setAttribute('data-active-src', videoSrc);
           if (posterSrc) mainVideo.poster = posterSrc;
           mainVideo.pause();
+          var sourceTag = mainVideo.querySelector('source');
+          if (sourceTag) {
+            sourceTag.src = videoSrc;
+            sourceTag.type = 'video/mp4';
+          }
           mainVideo.src = videoSrc;
           mainVideo.currentTime = 0;
           mainVideo.load();
