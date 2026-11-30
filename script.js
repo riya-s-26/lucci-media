@@ -36,8 +36,12 @@
       button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       if (button.hasAttribute('data-mobile-menu-trigger')) button.textContent = open ? 'Close' : 'Menu';
     });
+    if (open && header) {
+      mobileMenu.style.top = header.offsetHeight + 'px';
+    }
     mobileMenu.hidden = !open;
     document.body.classList.toggle('menu-open', open);
+    document.documentElement.classList.toggle('menu-open', open);
   };
 
   menuButtons.forEach((button) => button.addEventListener('click', () => {
@@ -51,18 +55,28 @@
     if (window.innerWidth > 760) setMenu(false);
   });
 
-  // Mobile Services Dropdown: Separate arrow toggle control for mobile accordion
-  const mobileDropdownToggle = document.querySelector('.mobile-dropdown-toggle');
-  const mobileDropdownMenu = document.querySelector('.mobile-dropdown-menu');
+  // Prevent background page touch scrolling while mobile menu is open
+  document.addEventListener('touchmove', (e) => {
+    if (document.body.classList.contains('menu-open') && !e.target.closest('#mobile-menu')) {
+      e.preventDefault();
+    }
+  }, { passive: false });
 
-  if (mobileDropdownToggle && mobileDropdownMenu) {
-    mobileDropdownToggle.addEventListener('click', (e) => {
+  // Mobile Services Dropdown: Accordion toggle for mobile services menu
+  const mobileDropdownHeaders = document.querySelectorAll('.mobile-dropdown-header');
+  mobileDropdownHeaders.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
       e.stopPropagation();
-      const isExpanded = mobileDropdownToggle.getAttribute('aria-expanded') === 'true';
-      mobileDropdownToggle.setAttribute('aria-expanded', String(!isExpanded));
-      mobileDropdownMenu.hidden = isExpanded;
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!isExpanded));
+      const targetId = btn.getAttribute('aria-controls');
+      const targetMenu = targetId ? document.getElementById(targetId) : btn.nextElementSibling;
+      if (targetMenu) {
+        targetMenu.hidden = isExpanded;
+      }
     });
-  }
+  });
 
   const revealItems = document.querySelectorAll('[data-reveal], .scroll-reveal, .reveal-stagger');
   if ('IntersectionObserver' in window && !reducedMotion) {
