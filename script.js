@@ -47,7 +47,7 @@
   menuButtons.forEach((button) => button.addEventListener('click', () => {
     setMenu(button.getAttribute('aria-expanded') !== 'true');
   }));
-  mobileMenu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+  mobileMenu?.querySelectorAll('a:not(.mobile-dropdown-header)').forEach((link) => link.addEventListener('click', () => setMenu(false)));
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') setMenu(false);
   });
@@ -62,18 +62,37 @@
     }
   }, { passive: false });
 
-  // Mobile Services Dropdown: Accordion toggle for mobile services menu
+  // Mobile Services Dropdown:
+  // First click expands the dropdown to reveal all service links.
+  // Second click navigates to the existing main Services page.
   const mobileDropdownHeaders = document.querySelectorAll('.mobile-dropdown-header');
   mobileDropdownHeaders.forEach((btn) => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
+    const handleAction = (e) => {
       const isExpanded = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', String(!isExpanded));
-      const targetId = btn.getAttribute('aria-controls');
-      const targetMenu = targetId ? document.getElementById(targetId) : btn.nextElementSibling;
-      if (targetMenu) {
-        targetMenu.hidden = isExpanded;
+      if (!isExpanded) {
+        // First click: expand dropdown
+        e.preventDefault();
+        e.stopPropagation();
+        btn.setAttribute('aria-expanded', 'true');
+        const targetId = btn.getAttribute('aria-controls');
+        const targetMenu = targetId ? document.getElementById(targetId) : btn.nextElementSibling;
+        if (targetMenu) {
+          targetMenu.hidden = false;
+        }
+      } else {
+        // Second click: navigate to main Services page
+        const targetUrl = btn.getAttribute('href');
+        if (targetUrl) {
+          setMenu(false);
+          window.location.href = targetUrl;
+        }
+      }
+    };
+
+    btn.addEventListener('click', handleAction);
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        handleAction(e);
       }
     });
   });
