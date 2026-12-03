@@ -816,8 +816,8 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 46%;
-  transform: scale(var(--hero-scale, 1.02));
+  object-position: center 25%;
+  transform: scale(var(--hero-scale, 1));
   transition: transform 0.15s ease-out;
 }
 
@@ -981,8 +981,15 @@ button {
     justify-content: center !important;
   }
 
+  .hero-bg-media {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
   .hero-bg-img {
-    object-position: center 38% !important;
+    object-position: center 22% !important;
   }
 
   .hero-kicker {
