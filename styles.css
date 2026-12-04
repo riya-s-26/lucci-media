@@ -6360,7 +6360,7 @@ p,
 }
 
 /* ==========================================================================
-   SERVICE PAGES (1Ã¢â‚¬â€œ8): HERO/MAIN HEADINGS ONLY (H1)
+   SERVICE PAGES (1–8): HERO/MAIN HEADINGS ONLY (H1)
    ========================================================================== */
 .service-page main h1,
 .brand-photography-page main h1,
@@ -6373,7 +6373,7 @@ p,
 }
 
 /* ==========================================================================
-   SERVICE PAGES (1Ã¢â‚¬â€œ8): ALL OTHER HEADINGS (H2-H6)
+   SERVICE PAGES (1–8): ALL OTHER HEADINGS (H2-H6)
    ========================================================================== */
 .service-page main h2,
 .service-page main h3,
@@ -6414,7 +6414,7 @@ p,
 }
 
 /* ==========================================================================
-   SERVICE PAGES (1Ã¢â‚¬â€œ8): DESCRIPTION PARAGRAPHS & SUPPORTING BODY TEXT
+   SERVICE PAGES (1–8): DESCRIPTION PARAGRAPHS & SUPPORTING BODY TEXT
    ========================================================================== */
 .service-page main p:not(.smm-proof-quote):not(.ts-proof-quote):not(.bp-quote-text):not(.csp-proof-quote):not(.bip-proof-quote):not(.wdp-proof-quote):not(.gbp-proof-quote):not([class*="eyebrow"]):not([class*="kicker"]):not([class*="badge"]),
 .brand-photography-page main p:not(.bp-quote-text):not([class*="eyebrow"]):not([class*="kicker"]):not([class*="badge"]),
