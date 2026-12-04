@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LUCCI MEDIA â€” SERVICES PAGE STYLES (services.css)
+   LUCCI MEDIA Ã¢â‚¬â€ SERVICES PAGE STYLES (services.css)
    Clean, luxury editorial typography & layout inspired by client mockups.
    ========================================================================== */
 
@@ -277,7 +277,7 @@
 }
 
 .service-row.is-available:hover {
-  background-color: rgba(30, 27, 24, 0.02);
+  background-color: rgba(35, 31, 32, 0.02);
 }
 
 .service-row.is-soon {
@@ -288,7 +288,7 @@
 }
 
 .service-row.is-soon:hover {
-  background-color: rgba(30, 27, 24, 0.02);
+  background-color: rgba(35, 31, 32, 0.02);
 }
 
 .service-row.is-soon .service-name {
@@ -323,7 +323,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   3. PROCESS SECTION â€” HOW A PARTNERSHIP RUNS (REFERENCE IMAGE 2 EXACT)
+   3. PROCESS SECTION Ã¢â‚¬â€ HOW A PARTNERSHIP RUNS (REFERENCE IMAGE 2 EXACT)
    -------------------------------------------------------------------------- */
 .services-process-section {
   padding-block: clamp(56px, 7vw, 92px);

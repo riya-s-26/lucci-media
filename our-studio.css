@@ -19,15 +19,15 @@
   --studio-body: #545A6D;
   --studio-muted: #7A808B;
   --studio-accent: #545A6D;
-  --studio-border: rgba(30, 27, 24, 0.14);
-  --studio-border-subtle: rgba(30, 27, 24, 0.08);
-  --studio-border-dark: rgba(30, 27, 24, 0.50);
+  --studio-border: rgba(35, 31, 32, 0.14);
+  --studio-border-subtle: rgba(35, 31, 32, 0.08);
+  --studio-border-dark: rgba(35, 31, 32, 0.50);
   --studio-bg: #FDFDFC;
   --studio-bg-warm: #F1F1ED;
   --studio-bg-dark: #231F20;
   --font-studio-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-studio-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
-  --font-studio-mono: "Lekton", "Courier Prime", monospace;
+  --font-studio-mono: "Lekton", monospace;
   --font-studio-serif: Montserrat, "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -138,13 +138,13 @@
   cursor: pointer;
   align-self: flex-start;
   transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
-  box-shadow: 0 2px 8px rgba(30, 27, 24, 0.08);
+  box-shadow: 0 2px 8px rgba(35, 31, 32, 0.08);
 }
 
 .studio-cta-btn:hover {
   background-color: #231F20;
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(30, 27, 24, 0.16);
+  box-shadow: 0 4px 14px rgba(35, 31, 32, 0.16);
 }
 
 .studio-cta-btn svg {
@@ -241,7 +241,7 @@
 .studio-feature-card:hover {
   border-color: var(--studio-border-dark);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(30, 27, 24, 0.06);
+  box-shadow: 0 6px 18px rgba(35, 31, 32, 0.06);
 }
 
 .studio-feature-num {

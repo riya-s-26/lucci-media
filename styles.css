@@ -1,10 +1,4 @@
-@font-face {
-  font-family: "Sita Sans Regular";
-  src: url("assets/fonts/sitasans-regular.woff") format("woff");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
+/* Approved brand @font-face rules only: ShapiroWideRegular, Montserrat, Lekton */
 
 @font-face {
   font-family: "ShapiroWideRegular";
@@ -46,62 +40,14 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "Courier Prime";
-  src: url("assets/fonts/courier-prime-latin-regular.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Courier Prime";
-  src: url("assets/fonts/courier-prime-latin-bold.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Courier Prime";
-  src: url("assets/fonts/courier-prime-latin-italic.woff2") format("woff2");
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Tesla";
-  src: url("assets/fonts/tesla.woff") format("woff");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
-/* Non-brand Nothing You Could Do font-face removed */
-
-@font-face {
-  font-family: "Hello January";
-  src: url("assets/fonts/hello-january.woff") format("woff"), url("assets/fonts/hello-january.otf") format("opentype"), url("assets/fonts/Hello%20January.otf") format("opentype"), url("assets/fonts/Hello January.otf") format("opentype");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "HelloJanuary";
-  src: url("assets/fonts/hello-january.woff") format("woff"), url("assets/fonts/hello-january.otf") format("opentype"), url("assets/fonts/Hello%20January.otf") format("opentype"), url("assets/fonts/Hello January.otf") format("opentype");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
+/* Non-brand Courier Prime, Tesla, Hello January @font-face rules removed */
 
 :root {
-  --lm-slate: #7A808B;
+  --lm-slate: #545A6D;
   --lm-ash: #7A808B;
   --lm-espresso: #231F20;
   --lm-black: #231F20;
-  --lm-stone: #EDEDED;
+  --lm-stone: #F1F1ED;
   --lm-paper: #FDFDFC;
   --paper: var(--lm-paper);
   --cream: var(--lm-stone);
@@ -116,7 +62,7 @@
   --sans: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   --serif: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   --label: "Lekton", "Courier New", monospace;
-  --typewriter: "Courier Prime", "Lekton", "Courier New", monospace;
+  --typewriter: "Lekton", "Courier New", monospace;
   --script: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   --page: min(1240px, calc(100% - 96px));
   --ease: cubic-bezier(.22, .72, .2, 1);
@@ -1040,7 +986,7 @@ button {
   height: 6px;
   border-radius: 50%;
   background: var(--wine);
-  box-shadow: 0 0 0 4px rgba(35, 30, 27, .1);
+  box-shadow: 0 0 0 4px rgba(35, 31, 32, .1);
 }
 
 h1,
@@ -2152,7 +2098,7 @@ h2 em {
 
 .tsa-behind-title {
   color: #231F20;
-  font-family: 'Sita Sans Regular', var(--sans);
+  font-family: 'ShapiroWideRegular', var(--sans);
   font-size: clamp(16px, 1.45vw, 19px);
   line-height: 1.25;
   font-weight: 400;
@@ -2427,7 +2373,7 @@ h2 em {
 .city-card-caption,
 .city-polaroid-caption {
   margin-top: 18px;
-  font-family: 'Tesla', var(--script), cursive;
+  font-family: 'ShapiroWideRegular', var(--sans);
   font-size: clamp(24px, 2.5vw, 32px);
   color: #FFFFFF;
   letter-spacing: 0.02em;
@@ -2559,7 +2505,7 @@ h2 em {
 }
 
 .tsa-testimonial-signature {
-  font-family: 'Tesla', cursive, 'Brush Script MT', sans-serif;
+  font-family: 'ShapiroWideRegular', var(--sans);
   font-size: clamp(28px, 3.4vw, 42px);
   color: #231F20;
   letter-spacing: 0.02em;
@@ -2694,7 +2640,7 @@ h2 em {
   color: #FFFFFF;
   background: #231F20;
   border-radius: 999px;
-  box-shadow: 0 4px 18px rgba(35, 30, 27, 0.16);
+  box-shadow: 0 4px 18px rgba(35, 31, 32, 0.16);
 }
 
 .button-light:hover {
@@ -4126,7 +4072,7 @@ html.lenis body {
 
 .eyebrow-dot {
   background: #231F20;
-  box-shadow: 0 0 0 4px rgba(35, 30, 27, .12);
+  box-shadow: 0 0 0 4px rgba(35, 31, 32, .12);
 }
 
 h1,
@@ -4576,7 +4522,7 @@ h2 em {
 }
 
 .tsa-service-title::after {
-  content: "â†’";
+  content: "Ã¢â€ â€™";
   display: inline-block;
   font-family: var(--sans);
   font-weight: 300;
@@ -5172,7 +5118,7 @@ h2 em {
 .button-light {
   color: #FFFFFF;
   background: #231F20;
-  box-shadow: 0 4px 18px rgba(35, 30, 27, 0.16);
+  box-shadow: 0 4px 18px rgba(35, 31, 32, 0.16);
   border-radius: 999px;
 }
 
@@ -6024,7 +5970,7 @@ h2 em {
   align-items: center;
   gap: 8px;
   padding: 8px 16px;
-  background: rgba(28, 25, 23, 0.88);
+  background: rgba(35, 31, 32, 0.88);
   color: #FFFFFF;
   font-family: var(--label);
   font-size: 10px;
@@ -6414,7 +6360,7 @@ p,
 }
 
 /* ==========================================================================
-   SERVICE PAGES (1â€“8): HERO/MAIN HEADINGS ONLY (H1)
+   SERVICE PAGES (1Ã¢â‚¬â€œ8): HERO/MAIN HEADINGS ONLY (H1)
    ========================================================================== */
 .service-page main h1,
 .brand-photography-page main h1,
@@ -6427,7 +6373,7 @@ p,
 }
 
 /* ==========================================================================
-   SERVICE PAGES (1â€“8): ALL OTHER HEADINGS (H2-H6)
+   SERVICE PAGES (1Ã¢â‚¬â€œ8): ALL OTHER HEADINGS (H2-H6)
    ========================================================================== */
 .service-page main h2,
 .service-page main h3,
@@ -6468,7 +6414,7 @@ p,
 }
 
 /* ==========================================================================
-   SERVICE PAGES (1â€“8): DESCRIPTION PARAGRAPHS & SUPPORTING BODY TEXT
+   SERVICE PAGES (1Ã¢â‚¬â€œ8): DESCRIPTION PARAGRAPHS & SUPPORTING BODY TEXT
    ========================================================================== */
 .service-page main p:not(.smm-proof-quote):not(.ts-proof-quote):not(.bp-quote-text):not(.csp-proof-quote):not(.bip-proof-quote):not(.wdp-proof-quote):not(.gbp-proof-quote):not([class*="eyebrow"]):not([class*="kicker"]):not([class*="badge"]),
 .brand-photography-page main p:not(.bp-quote-text):not([class*="eyebrow"]):not([class*="kicker"]):not([class*="badge"]),

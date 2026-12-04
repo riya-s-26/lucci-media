@@ -285,7 +285,7 @@
   color: var(--about-text-dark);
   text-transform: uppercase !important;
   text-decoration: none;
-  border-bottom: 1px solid rgba(30, 27, 24, 0.4);
+  border-bottom: 1px solid rgba(35, 31, 32, 0.4);
   padding-bottom: 3px;
   transition: color .25s ease, border-color .25s ease;
 }
@@ -703,8 +703,7 @@
   }
 }
 
-@font-face { font-family: "Hello January"; src: url("assets/fonts/hello-january.woff") format("woff"), url("assets/fonts/hello-january.otf") format("opentype"), url("assets/fonts/Hello%20January.otf") format("opentype"), url("assets/fonts/Hello January.otf") format("opentype"); font-style: normal; font-weight: 400; font-display: swap; }
-@font-face { font-family: "HelloJanuary"; src: url("assets/fonts/hello-january.woff") format("woff"), url("assets/fonts/hello-january.otf") format("opentype"), url("assets/fonts/Hello%20January.otf") format("opentype"), url("assets/fonts/Hello January.otf") format("opentype"); font-style: normal; font-weight: 400; font-display: swap; }
+/* Non-brand Hello January @font-face rules removed */
 
 .footer-script {
   font-family: 'ShapiroWideRegular', var(--sans) !important;

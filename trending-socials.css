@@ -18,14 +18,14 @@
   --ts-dark: #231F20;
   --ts-body: #545A6D;
   --ts-muted: #7A808B;
-  --ts-border: rgba(30, 27, 24, 0.14);
-  --ts-border-dark: rgba(30, 27, 24, 0.50);
-  --ts-border-subtle: rgba(30, 27, 24, 0.08);
+  --ts-border: rgba(35, 31, 32, 0.14);
+  --ts-border-dark: rgba(35, 31, 32, 0.50);
+  --ts-border-subtle: rgba(35, 31, 32, 0.08);
   --ts-bg: #FDFDFC;
   --ts-bg-dark: #231F20;
   --font-ts-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-ts-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
-  --font-ts-mono: "Lekton", "Courier Prime", monospace;
+  --font-ts-mono: "Lekton", monospace;
   --font-ts-serif: Montserrat, "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -123,7 +123,7 @@
 .ts-hero-divider {
   width: 100%;
   height: 1px;
-  background-color: rgba(30, 27, 24, 0.12);
+  background-color: rgba(35, 31, 32, 0.12);
   margin: 0 0 1.25rem 0;
 }
 

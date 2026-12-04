@@ -18,15 +18,15 @@
   --wdp-dark: #231F20;
   --wdp-body: #545A6D;
   --wdp-muted: #7A808B;
-  --wdp-border: rgba(30, 27, 24, 0.14);
-  --wdp-border-dark: rgba(30, 27, 24, 0.45);
-  --wdp-border-subtle: rgba(30, 27, 24, 0.08);
+  --wdp-border: rgba(35, 31, 32, 0.14);
+  --wdp-border-dark: rgba(35, 31, 32, 0.45);
+  --wdp-border-subtle: rgba(35, 31, 32, 0.08);
   --wdp-bg: #FDFDFC;
   --wdp-bg-warm: #F1F1ED;
   --wdp-bg-dark: #231F20;
   --font-wdp-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-wdp-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
-  --font-wdp-mono: "Lekton", "Courier Prime", monospace;
+  --font-wdp-mono: "Lekton", monospace;
   --font-wdp-serif: Montserrat, "Helvetica Neue", Arial, sans-serif;
 }
 
