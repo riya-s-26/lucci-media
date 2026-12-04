@@ -295,6 +295,7 @@
   height: auto;
   aspect-ratio: 380 / 300;
   object-fit: cover;
+  object-position: center 75%;
   display: block;
 }
 
