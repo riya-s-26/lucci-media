@@ -15,15 +15,15 @@
 }
 
 :root {
-  --bip-dark: #1E1B18;
-  --bip-body: #55514C;
-  --bip-muted: #7A7570;
+  --bip-dark: #231F20;
+  --bip-body: #545A6D;
+  --bip-muted: #7A808B;
   --bip-border: rgba(30, 27, 24, 0.14);
   --bip-border-dark: rgba(30, 27, 24, 0.45);
   --bip-border-subtle: rgba(30, 27, 24, 0.08);
-  --bip-bg: #FFFFFF;
-  --bip-bg-warm: #FAF8F5;
-  --bip-bg-dark: #191816;
+  --bip-bg: #FDFDFC;
+  --bip-bg-warm: #F1F1ED;
+  --bip-bg-dark: #231F20;
   --font-bip-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-bip-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
   --font-bip-mono: "Lekton", "Courier Prime", monospace;
@@ -166,7 +166,7 @@
 .bip-hero-media {
   position: relative;
   width: 100%;
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
   border: 1px solid var(--bip-border);
   overflow: hidden;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
@@ -258,7 +258,7 @@
 
 .bip-details-media {
   border: 1px solid var(--bip-border);
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
   overflow: hidden;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
 }
@@ -432,7 +432,7 @@
 }
 
 .bip-faq-trigger:hover {
-  color: #000;
+  color: #231F20;
 }
 
 .bip-faq-icon {
@@ -503,7 +503,7 @@
   color: var(--bip-dark);
   text-decoration: none;
   border: 1px solid var(--bip-dark);
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   padding: 0.95rem 2.25rem;
   transition: all 0.25s ease;
 }
@@ -557,7 +557,7 @@
 }
 
 .bip-investment-btn:hover {
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   color: var(--bip-dark) !important;
   border-color: #FFFFFF;
   transform: translateY(-2px);

@@ -1,12 +1,12 @@
 /* ==========================================================================
-   LUCCI MEDIA — INQUIRY PAGE STYLES (inquire.css)
+   LUCCI MEDIA â€” INQUIRY PAGE STYLES (inquire.css)
    Pure white, editorial luxury typography & form styling matching reference.
    ========================================================================== */
 
 /* Page Wrapper & Base Reset */
 .inquiry-page-main {
-  background: #FFFFFF;
-  color: #111111;
+  background: #FDFDFC;
+  color: #231F20;
   overflow-x: hidden;
   padding-bottom: clamp(60px, 8vw, 100px);
 }
@@ -30,7 +30,7 @@
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #767676;
+  color: #7A808B;
   margin-bottom: clamp(16px, 2vw, 24px);
   display: block;
 }
@@ -41,7 +41,7 @@
 .inquiry-hero-section {
   padding-top: clamp(48px, 6vw, 84px);
   padding-bottom: clamp(40px, 5vw, 64px);
-  background: #FFFFFF;
+  background: #FDFDFC;
 }
 
 .inquiry-hero-layout {
@@ -63,7 +63,7 @@
   line-height: 1.08;
   letter-spacing: -0.02em;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
   margin-bottom: clamp(20px, 2.5vw, 32px);
 }
 
@@ -71,7 +71,7 @@
   font-family: var(--sans);
   font-size: clamp(13.5px, 1.15vw, 15px);
   line-height: 1.68;
-  color: #444444;
+  color: #545A6D;
   max-width: 480px;
   margin: 0;
 }
@@ -103,7 +103,7 @@
    -------------------------------------------------------------------------- */
 .inquiry-form-section {
   padding-block: clamp(24px, 3vw, 48px);
-  background: #FFFFFF;
+  background: #FDFDFC;
 }
 
 .inquiry-form-container {
@@ -136,7 +136,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
   display: block;
   margin: 0;
 }
@@ -147,8 +147,8 @@
 .inquiry-textarea {
   font-family: var(--sans);
   font-size: 13.5px;
-  color: #111111;
-  background-color: #FFFFFF;
+  color: #231F20;
+  background-color: #FDFDFC;
   border: 1px solid #DCDCDC;
   border-radius: 2px;
   padding: 13px 16px;
@@ -160,7 +160,7 @@
 
 .inquiry-input::placeholder,
 .inquiry-textarea::placeholder {
-  color: #8E8A85;
+  color: #7A808B;
   font-weight: 400;
   opacity: 1;
 }
@@ -168,8 +168,8 @@
 .inquiry-input:focus,
 .inquiry-select:focus,
 .inquiry-textarea:focus {
-  border-color: #111111;
-  box-shadow: 0 0 0 1px #111111;
+  border-color: #231F20;
+  box-shadow: 0 0 0 1px #231F20;
 }
 
 /* Custom Select Dropdown with Chevron */
@@ -188,12 +188,12 @@
 
 .inquiry-select:invalid,
 .inquiry-select option[value=""] {
-  color: #8E8A85;
+  color: #7A808B;
 }
 
 .inquiry-select option {
-  color: #111111;
-  background: #FFFFFF;
+  color: #231F20;
+  background: #FDFDFC;
 }
 
 .select-chevron {
@@ -204,7 +204,7 @@
   pointer-events: none;
   width: 10px;
   height: 6px;
-  color: #767676;
+  color: #7A808B;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -235,7 +235,7 @@
   pointer-events: none;
   width: 16px;
   height: 16px;
-  color: #767676;
+  color: #7A808B;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -328,7 +328,7 @@
   user-select: none;
   font-family: var(--sans);
   font-size: 12.5px;
-  color: #222222;
+  color: #231F20;
   font-weight: 400;
   line-height: 1.35;
   margin: 0;
@@ -349,7 +349,7 @@
   height: 16px;
   border: 1.4px solid #CBC8C3;
   border-radius: 50%;
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -358,17 +358,17 @@
 }
 
 .inquiry-radio-label:hover .radio-custom {
-  border-color: #767676;
+  border-color: #7A808B;
 }
 
 .inquiry-radio:focus-visible + .radio-custom {
-  outline: 2px solid #111111;
+  outline: 2px solid #231F20;
   outline-offset: 2px;
 }
 
 .inquiry-radio:checked + .radio-custom {
-  border-color: #111111;
-  background-color: #111111;
+  border-color: #231F20;
+  background-color: #231F20;
   box-shadow: inset 0 0 0 3px #FFFFFF;
 }
 
@@ -431,7 +431,7 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
-  background: #111111;
+  background: #231F20;
   color: #FFFFFF;
   font-family: var(--label);
   font-size: 11px;
@@ -450,7 +450,7 @@
 }
 
 .inquiry-submit-btn:hover {
-  background: #000000;
+  background: #231F20;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
@@ -476,11 +476,11 @@
 .has-error .inquiry-input,
 .has-error .inquiry-select,
 .has-error .inquiry-textarea {
-  border-color: #D32F2F !important;
+  border-color: #231F20 !important;
 }
 
 .field-error-msg {
-  color: #D32F2F;
+  color: #231F20;
   font-family: var(--sans);
   font-size: 11px;
   margin-top: 4px;
@@ -494,7 +494,7 @@
   width: 100%;
   max-width: 100%;
   padding: clamp(48px, 6vw, 84px) clamp(20px, 3.5vw, 48px);
-  background: #FFFFFF;
+  background: #FDFDFC;
   border: 1px solid #EBEBEB;
   border-radius: 3px;
   text-align: center;
@@ -525,7 +525,7 @@
 .inquiry-confirmation-check {
   width: 44px;
   height: 44px;
-  color: #111111;
+  color: #231F20;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -544,7 +544,7 @@
   font-weight: 500;
   line-height: 1.18;
   letter-spacing: -0.01em;
-  color: #111111;
+  color: #231F20;
   text-transform: none;
   margin: 0 0 clamp(16px, 2vw, 24px) 0;
   overflow-wrap: break-word;
@@ -555,12 +555,12 @@
   font-family: var(--sans);
   font-size: clamp(14px, 1.15vw, 16px);
   line-height: 1.72;
-  color: #444444;
+  color: #545A6D;
   margin: 0 0 clamp(24px, 3vw, 36px) 0;
 }
 
 .inquiry-confirmation-link {
-  color: #111111;
+  color: #231F20;
   text-decoration: underline;
   text-underline-offset: 3px;
   font-weight: 600;
@@ -568,7 +568,7 @@
 }
 
 .inquiry-confirmation-link:hover {
-  color: #000000;
+  color: #231F20;
 }
 
 /* --------------------------------------------------------------------------

@@ -15,16 +15,16 @@
 }
 
 :root {
-  --studio-dark: #1E1B18;
-  --studio-body: #55514C;
-  --studio-muted: #7A7570;
-  --studio-accent: #A37F5D;
+  --studio-dark: #231F20;
+  --studio-body: #545A6D;
+  --studio-muted: #7A808B;
+  --studio-accent: #545A6D;
   --studio-border: rgba(30, 27, 24, 0.14);
   --studio-border-subtle: rgba(30, 27, 24, 0.08);
   --studio-border-dark: rgba(30, 27, 24, 0.50);
-  --studio-bg: #FFFFFF;
-  --studio-bg-warm: #FBF9F6;
-  --studio-bg-dark: #191816;
+  --studio-bg: #FDFDFC;
+  --studio-bg-warm: #F1F1ED;
+  --studio-bg-dark: #231F20;
   --font-studio-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-studio-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
   --font-studio-mono: "Lekton", "Courier Prime", monospace;
@@ -142,7 +142,7 @@
 }
 
 .studio-cta-btn:hover {
-  background-color: #000000;
+  background-color: #231F20;
   transform: translateY(-1px);
   box-shadow: 0 4px 14px rgba(30, 27, 24, 0.16);
 }
@@ -171,7 +171,7 @@
   aspect-ratio: 3 / 2;
   overflow: hidden;
   border: 1px solid var(--studio-border-subtle);
-  background-color: #F0EFEA;
+  background-color: #F1F1ED;
 }
 
 .studio-hero-frame img {
@@ -227,7 +227,7 @@
 }
 
 .studio-feature-card {
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   border: 1px solid var(--studio-border);
   padding: 1.75rem 1.5rem;
   display: flex;
@@ -302,7 +302,7 @@
   width: 100%;
   max-width: 1040px;
   margin: 0 auto clamp(3rem, 5vw, 4.5rem);
-  background-color: #000000;
+  background-color: #231F20;
   border: 1px solid var(--studio-border-subtle);
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
   overflow: hidden;
@@ -312,7 +312,7 @@
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background-color: #000000;
+  background-color: #231F20;
 }
 
 .studio-work-video {
@@ -320,7 +320,7 @@
   height: 100%;
   display: block;
   object-fit: cover;
-  background-color: #000000;
+  background-color: #231F20;
 }
 
 /* ==========================================================================
@@ -568,7 +568,7 @@
 }
 
 .studio-bottom-cta-btn:hover {
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   color: var(--studio-dark) !important;
 }
 

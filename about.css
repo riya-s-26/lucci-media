@@ -6,12 +6,12 @@
 :root {
   --about-gutter: clamp(56px, 5.5vw, 76px);
   --about-border: #D3D3D3;
-  --about-border-subtle: #E1E0DE;
+  --about-border-subtle: #F1F1ED;
   --about-bg: #FDFDFC;
-  --about-text-dark: #1E1B18;
-  --about-text-body: #55504B;
-  --about-text-muted: #7A7570;
-  --about-text-num: #8A847F;
+  --about-text-dark: #231F20;
+  --about-text-body: #545A6D;
+  --about-text-muted: #7A808B;
+  --about-text-num: #7A808B;
 }
 
 .about-page-main {
@@ -149,7 +149,7 @@
 .about-hero-media {
   position: relative;
   overflow: hidden;
-  background-color: #F4F3EF;
+  background-color: #F1F1ED;
   aspect-ratio: 16 / 10;
   width: 100%;
 }
@@ -194,7 +194,7 @@
 .about-story-main-img {
   position: relative;
   overflow: hidden;
-  background-color: #F4F3EF;
+  background-color: #F1F1ED;
   height: 100%;
 }
 
@@ -219,7 +219,7 @@
 .about-story-sub-img {
   position: relative;
   overflow: hidden;
-  background-color: #F4F3EF;
+  background-color: #F1F1ED;
   flex: 1;
   height: calc(50% - 6px);
 }
@@ -291,14 +291,14 @@
 }
 
 .about-text-link:hover {
-  color: #000000;
-  border-color: #000000;
+  color: #231F20;
+  border-color: #231F20;
 }
 
 .about-think-media {
   position: relative;
   overflow: hidden;
-  background-color: #F4F3EF;
+  background-color: #F1F1ED;
   aspect-ratio: 16 / 10;
   width: 100%;
 }
@@ -422,7 +422,7 @@
   width: 100%;
   aspect-ratio: 3 / 4;
   overflow: hidden;
-  background-color: #F4F3EF;
+  background-color: #F1F1ED;
   border: 1px solid var(--about-border-subtle);
   transition: transform .4s var(--ease), box-shadow .4s ease;
 }
@@ -444,8 +444,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #F5F4F0;
-  border: 1px dashed #D3D1CB;
+  background-color: #F1F1ED;
+  border: 1px dashed #F1F1ED;
 }
 
 .about-team-placeholder .team-placeholder-inner {
@@ -549,7 +549,7 @@
 }
 
 .about-cta-button:hover {
-  background-color: #38332E;
+  background-color: #323232;
   transform: translateY(-2px);
 }
 
@@ -709,7 +709,7 @@
 .footer-script {
   font-family: 'ShapiroWideRegular', var(--sans) !important;
   font-size: clamp(24px, 2.8vw, 36px) !important;
-  color: #2D1118 !important;
+  color: #323232 !important;
   letter-spacing: 0.02em !important;
   line-height: 1 !important;
   margin-top: -3px !important;

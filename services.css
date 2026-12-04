@@ -1,12 +1,12 @@
 /* ==========================================================================
-   LUCCI MEDIA — SERVICES PAGE STYLES (services.css)
+   LUCCI MEDIA â€” SERVICES PAGE STYLES (services.css)
    Clean, luxury editorial typography & layout inspired by client mockups.
    ========================================================================== */
 
 /* Page Wrapper & Base Reset */
 .services-page-main {
-  background: #FFFFFF;
-  color: #111111;
+  background: #FDFDFC;
+  color: #231F20;
   overflow-x: hidden;
   padding-bottom: clamp(60px, 8vw, 100px);
 }
@@ -35,7 +35,7 @@
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #767676;
+  color: #7A808B;
   margin-bottom: clamp(16px, 2vw, 24px);
   display: block;
 }
@@ -46,7 +46,7 @@
 .services-hero-section {
   padding-top: clamp(48px, 6vw, 84px);
   padding-bottom: clamp(48px, 6vw, 76px);
-  background: #FFFFFF;
+  background: #FDFDFC;
 }
 
 .services-hero-layout {
@@ -68,7 +68,7 @@
   line-height: 1.08;
   letter-spacing: -0.02em;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
   margin-bottom: clamp(20px, 2.5vw, 32px);
 }
 
@@ -76,7 +76,7 @@
   font-family: var(--sans);
   font-size: clamp(13.5px, 1.15vw, 15px);
   line-height: 1.68;
-  color: #444444;
+  color: #545A6D;
   max-width: 480px;
 }
 
@@ -107,7 +107,7 @@
    -------------------------------------------------------------------------- */
 .services-table-section {
   padding-block: clamp(20px, 3vw, 40px);
-  background: #FFFFFF;
+  background: #FDFDFC;
 }
 
 .services-table {
@@ -140,7 +140,7 @@
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: #767676;
+  color: #7A808B;
   display: block;
   margin-bottom: 12px;
 }
@@ -152,7 +152,7 @@
   letter-spacing: 0.04em;
   line-height: 1.25;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
 }
 
 /* Col 2: Hook / Sub-Headline */
@@ -170,7 +170,7 @@
   letter-spacing: 0.02em;
   line-height: 1.35;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
 }
 
 /* Col 3: Description / Summary */
@@ -185,7 +185,7 @@
   font-family: var(--sans);
   font-size: clamp(12.5px, 1.05vw, 13.5px);
   line-height: 1.65;
-  color: #444444;
+  color: #545A6D;
   margin: 0;
 }
 
@@ -206,7 +206,7 @@
   font-family: var(--sans);
   font-size: clamp(12px, 0.98vw, 13px);
   line-height: 1.55;
-  color: #222222;
+  color: #231F20;
   margin: 0;
 }
 
@@ -214,7 +214,7 @@
   font-family: var(--sans);
   font-size: clamp(11.5px, 0.9vw, 12.5px);
   line-height: 1.5;
-  color: #666666;
+  color: #7A808B;
   margin-top: 8px;
 }
 
@@ -228,7 +228,7 @@
   font-family: var(--sans);
   font-size: clamp(11.5px, 0.92vw, 12.5px);
   line-height: 1.5;
-  color: #333333;
+  color: #323232;
   margin: 0;
 }
 
@@ -260,13 +260,13 @@
 }
 
 .service-status-badge.is-available {
-  background: #1E1B18;
+  background: #231F20;
   color: #FFFFFF;
 }
 
 .service-status-badge.is-soon {
-  background: #F4F2EE;
-  color: #8A847F;
+  background: #F1F1ED;
+  color: #7A808B;
   border: 1px solid rgba(0, 0, 0, 0.06);
 }
 
@@ -292,15 +292,15 @@
 }
 
 .service-row.is-soon .service-name {
-  color: #2D2824;
+  color: #231F20;
 }
 
 .service-row.is-soon .service-headline {
-  color: #44403C;
+  color: #545A6D;
 }
 
 .service-row.is-soon .service-desc {
-  color: #6E6862;
+  color: #7A808B;
 }
 
 .service-row-action {
@@ -312,22 +312,22 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin-top: 10px;
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
 .service-row.is-available:hover .service-row-action {
-  color: #000000;
+  color: #231F20;
   transform: translateX(4px);
 }
 
 /* --------------------------------------------------------------------------
-   3. PROCESS SECTION — HOW A PARTNERSHIP RUNS (REFERENCE IMAGE 2 EXACT)
+   3. PROCESS SECTION â€” HOW A PARTNERSHIP RUNS (REFERENCE IMAGE 2 EXACT)
    -------------------------------------------------------------------------- */
 .services-process-section {
   padding-block: clamp(56px, 7vw, 92px);
-  background: #FFFFFF;
+  background: #FDFDFC;
 }
 
 .process-layout {
@@ -349,7 +349,7 @@
   line-height: 1.1;
   letter-spacing: -0.01em;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
 }
 
 .process-steps-track {
@@ -377,15 +377,15 @@
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  border: 1.3px solid #111111;
+  border: 1.3px solid #231F20;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-family: 'ShapiroWideRegular', var(--sans);
   font-size: 13px;
   font-weight: 600;
-  color: #111111;
-  background: #FFFFFF;
+  color: #231F20;
+  background: #FDFDFC;
   flex-shrink: 0;
   line-height: 1;
 }
@@ -411,7 +411,7 @@
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
   margin-bottom: 8px;
   line-height: 1.3;
 }
@@ -420,7 +420,7 @@
   font-family: var(--sans);
   font-size: 12px;
   line-height: 1.6;
-  color: #555555;
+  color: #545A6D;
   margin: 0;
 }
 
@@ -431,7 +431,7 @@
   padding-block: clamp(52px, 6.5vw, 84px);
   border-top: 1px solid #E5E5E5;
   border-bottom: 1px solid #E5E5E5;
-  background: #FFFFFF;
+  background: #FDFDFC;
 }
 
 .who-layout {
@@ -453,7 +453,7 @@
   line-height: 1.1;
   letter-spacing: -0.01em;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
 }
 
 .who-content-col {
@@ -465,7 +465,7 @@
   font-size: clamp(14px, 1.25vw, 17px);
   font-weight: 400;
   line-height: 1.78;
-  color: #333333;
+  color: #323232;
   max-width: 680px;
   margin: 0;
 }
@@ -475,7 +475,7 @@
    -------------------------------------------------------------------------- */
 .services-cta-section {
   padding-block: clamp(60px, 7.5vw, 96px);
-  background: #FFFFFF;
+  background: #FDFDFC;
 }
 
 .services-cta-card {
@@ -505,7 +505,7 @@
   line-height: 1.15;
   letter-spacing: -0.01em;
   text-transform: uppercase;
-  color: #111111;
+  color: #231F20;
   margin: 0;
 }
 
@@ -513,7 +513,7 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: #111111;
+  background: #231F20;
   color: #FFFFFF;
   font-family: var(--label);
   font-size: 11px;
@@ -528,7 +528,7 @@
 }
 
 .services-cta-btn:hover {
-  background: #000000;
+  background: #231F20;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }

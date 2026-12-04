@@ -15,14 +15,14 @@
 }
 
 :root {
-  --ts-dark: #1E1B18;
-  --ts-body: #55514C;
-  --ts-muted: #7A7570;
+  --ts-dark: #231F20;
+  --ts-body: #545A6D;
+  --ts-muted: #7A808B;
   --ts-border: rgba(30, 27, 24, 0.14);
   --ts-border-dark: rgba(30, 27, 24, 0.50);
   --ts-border-subtle: rgba(30, 27, 24, 0.08);
-  --ts-bg: #FFFFFF;
-  --ts-bg-dark: #191816;
+  --ts-bg: #FDFDFC;
+  --ts-bg-dark: #231F20;
   --font-ts-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-ts-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
   --font-ts-mono: "Lekton", "Courier Prime", monospace;
@@ -150,7 +150,7 @@
   max-height: 460px;
   border: 1px solid var(--ts-border);
   overflow: hidden;
-  background-color: #F8F7F5;
+  background-color: #F1F1ED;
 }
 
 .ts-hero-img-wrap img {
@@ -300,7 +300,7 @@
   max-height: 480px;
   border: 1px solid var(--ts-border);
   overflow: hidden;
-  background-color: #F8F7F5;
+  background-color: #F1F1ED;
 }
 
 .ts-middle-image-wrap img {
@@ -462,8 +462,8 @@
 }
 
 .ts-invest-btn:hover {
-  background-color: #FFFFFF;
-  color: #1E1B18;
+  background-color: #FDFDFC;
+  color: #231F20;
 }
 
 /* --------------------------------------------------------------------------
@@ -568,7 +568,7 @@
 }
 
 .ts-faq-trigger:hover {
-  color: #2D1118;
+  color: #323232;
 }
 
 .ts-faq-icon {
@@ -624,7 +624,7 @@
   height: 100%;
   min-height: 340px;
   overflow: hidden;
-  background-color: #231E1B;
+  background-color: #231F20;
 }
 
 .ts-cta-image-wrap img {
@@ -676,8 +676,8 @@
 }
 
 .ts-cta-button:hover {
-  background-color: #FFFFFF;
-  color: #1E1B18;
+  background-color: #FDFDFC;
+  color: #231F20;
 }
 
 /* --------------------------------------------------------------------------

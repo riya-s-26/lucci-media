@@ -28,10 +28,10 @@
   width: 100%;
   max-width: 480px;
   margin: 0 auto 32px;
-  border: 1px solid #E8E5E0;
+  border: 1px solid #F1F1ED;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
   overflow: hidden;
-  background-color: #F7F5F0;
+  background-color: #F1F1ED;
   line-height: 0;
 }
 
@@ -54,7 +54,7 @@
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.22em;
-  color: #7A7570;
+  color: #7A808B;
   text-transform: uppercase !important;
 }
 
@@ -65,7 +65,7 @@
   font-weight: 400;
   letter-spacing: 0.02em;
   line-height: 1.1;
-  color: #1E1B18;
+  color: #231F20;
   text-transform: uppercase !important;
 }
 
@@ -81,7 +81,7 @@
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
   font-size: clamp(14px, 1.2vw, 16px);
   line-height: 1.75;
-  color: #55504B;
+  color: #545A6D;
   max-width: 520px;
   text-transform: none !important;
 }
@@ -110,25 +110,25 @@
 }
 
 .cs-btn-primary {
-  background-color: #1E1B18;
+  background-color: #231F20;
   color: #FFFFFF !important;
-  border: 1px solid #1E1B18;
+  border: 1px solid #231F20;
 }
 .cs-btn-primary:hover {
-  background-color: #3d3733;
-  border-color: #3d3733;
+  background-color: #323232;
+  border-color: #323232;
   transform: translateY(-2px);
 }
 
 .cs-btn-secondary {
   background-color: transparent;
-  color: #1E1B18 !important;
+  color: #231F20 !important;
   border: 1px solid #C7C6C4;
 }
 .cs-btn-secondary:hover {
-  background-color: #1E1B18;
+  background-color: #231F20;
   color: #FFFFFF !important;
-  border-color: #1E1B18;
+  border-color: #231F20;
   transform: translateY(-2px);
 }
 
@@ -156,7 +156,7 @@
 .footer-script {
   font-family: 'ShapiroWideRegular', var(--sans) !important;
   font-size: clamp(24px, 2.8vw, 36px) !important;
-  color: #2D1118 !important;
+  color: #323232 !important;
   letter-spacing: 0.02em !important;
   line-height: 1 !important;
   margin-top: -3px !important;

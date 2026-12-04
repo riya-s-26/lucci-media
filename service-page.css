@@ -17,8 +17,8 @@
 
 .service-page {
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
-  color: #1E1B18;
-  background-color: #FFFFFF;
+  color: #231F20;
+  background-color: #FDFDFC;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
@@ -40,7 +40,7 @@
 -------------------------------------------------------------------------- */
 .smm-hero-section {
   padding: 3rem 0 3.5rem;
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   border-bottom: 1px solid rgba(30, 27, 24, 0.08);
   overflow: hidden;
 }
@@ -75,14 +75,14 @@
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   white-space: nowrap;
 }
 
 .smm-kicker-line {
   flex: 1;
   height: 1px;
-  background-color: #1E1B18;
+  background-color: #231F20;
   opacity: 0.25;
 }
 
@@ -94,7 +94,7 @@
   line-height: 1.1;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 1.25rem 0;
   padding: 0;
   text-align: left;
@@ -105,7 +105,7 @@
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
   font-size: 1rem;
   font-weight: 400;
-  color: #55514C;
+  color: #545A6D;
   line-height: 1.5;
   margin: 0 0 1.25rem 0;
   padding: 0;
@@ -132,7 +132,7 @@
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
   font-size: 0.875rem;
   line-height: 1.6;
-  color: #4A4641;
+  color: #545A6D;
   margin: 0;
   padding: 0;
   text-align: left;
@@ -172,14 +172,14 @@
   letter-spacing: 0.16em;
   line-height: 1.45;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin-bottom: 1.25rem;
 }
 
 .smm-right-kicker-line {
   width: 32px;
   height: 1px;
-  background-color: #1E1B18;
+  background-color: #231F20;
   margin-top: 0.85rem;
   opacity: 0.4;
 }
@@ -206,7 +206,7 @@
    Structured editorial bordered grid + right-side feature panel
 -------------------------------------------------------------------------- */
 .smm-included-section {
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
   padding: 4rem 0;
   border-top: 1px solid rgba(30, 27, 24, 0.08);
   border-bottom: 1px solid rgba(30, 27, 24, 0.08);
@@ -215,7 +215,7 @@
 /* Outer Bordered Card */
 .smm-included-card {
   border: 1px solid rgba(30, 27, 24, 0.14);
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
   box-sizing: border-box;
   overflow: hidden;
 }
@@ -224,7 +224,7 @@
 .smm-included-header {
   padding: 1.25rem 2rem;
   border-bottom: 1px solid rgba(30, 27, 24, 0.14);
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
 }
 
 .smm-included-header h2 {
@@ -233,7 +233,7 @@
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0;
   padding: 0;
 }
@@ -244,7 +244,7 @@
   grid-template-columns: 1fr 310px;
   gap: 0;
   align-items: stretch;
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
 }
 
 /* 3-Column Content Grid */
@@ -252,7 +252,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0;
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
 }
 
 /* Individual Service Item */
@@ -281,7 +281,7 @@
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: #1E1B18;
+  color: #231F20;
   margin-bottom: 0.5rem;
   line-height: 1;
 }
@@ -292,7 +292,7 @@
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 0.55rem 0;
   line-height: 1.35;
 }
@@ -302,7 +302,7 @@
   font-size: 0.8125rem;
   font-weight: 400;
   line-height: 1.5;
-  color: #55514C;
+  color: #545A6D;
   margin: 0;
   padding: 0;
   max-width: 26ch;
@@ -318,7 +318,7 @@
   justify-content: center;
   align-items: flex-start;
   box-sizing: border-box;
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
 }
 
 /* New, separate dark line in highlighted area */
@@ -338,7 +338,7 @@
   line-height: 1.15;
   letter-spacing: 0.01em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 0.85rem 0;
   max-width: 14ch;
   text-wrap: balance;
@@ -349,7 +349,7 @@
   font-size: 0.8125rem;
   font-weight: 400;
   line-height: 1.55;
-  color: #4A4641;
+  color: #545A6D;
   margin: 0;
   padding: 0;
   max-width: 22ch;
@@ -362,7 +362,7 @@
 -------------------------------------------------------------------------- */
 .smm-whofor-section {
   padding: 5rem 0;
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   border-bottom: 1px solid rgba(30, 27, 24, 0.08);
 }
 
@@ -413,7 +413,7 @@
   font-style: italic;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 1.5rem 0;
 }
 
@@ -421,7 +421,7 @@
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
   font-size: 0.95rem;
   line-height: 1.65;
-  color: #3D3935;
+  color: #323232;
   margin: 0 0 1rem 0;
 }
 
@@ -431,7 +431,7 @@
 -------------------------------------------------------------------------- */
 .smm-trio-section {
   padding: 4.5rem 0;
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   border-bottom: 1px solid rgba(30, 27, 24, 0.08);
 }
 
@@ -454,7 +454,7 @@
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 1.75rem 0;
   padding-bottom: 0.75rem;
   border-bottom: 1px solid rgba(30, 27, 24, 0.15);
@@ -471,7 +471,7 @@
   justify-content: space-between;
   padding: 0.85rem 0;
   border-bottom: 1px solid rgba(30, 27, 24, 0.1);
-  color: #1E1B18;
+  color: #231F20;
   text-decoration: none;
   font-size: 0.85rem;
   font-weight: 500;
@@ -479,7 +479,7 @@
 }
 
 .smm-service-link:hover {
-  color: #A37F5D;
+  color: #545A6D;
   transform: translateX(4px);
 }
 
@@ -510,18 +510,18 @@
 .smm-step-num {
   font-size: 0.82rem;
   font-weight: 700;
-  color: #1E1B18;
+  color: #231F20;
 }
 
 .smm-step-body {
   font-size: 0.82rem;
   line-height: 1.5;
-  color: #4A4641;
+  color: #545A6D;
 }
 
 .smm-step-name {
   font-weight: 700;
-  color: #1E1B18;
+  color: #231F20;
   margin-right: 0.25rem;
 }
 
@@ -550,7 +550,7 @@
   font-size: clamp(3.5rem, 5vw, 5rem);
   font-weight: 700;
   line-height: 0.95;
-  color: #1E1B18;
+  color: #231F20;
   letter-spacing: -0.03em;
   margin-bottom: 1.25rem;
 }
@@ -559,7 +559,7 @@
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
   font-size: 0.875rem;
   line-height: 1.5;
-  color: #4A4641;
+  color: #545A6D;
   margin: 0;
   max-width: 260px;
 }
@@ -569,7 +569,7 @@
 -------------------------------------------------------------------------- */
 .smm-invest-proof-section {
   padding: 4.5rem 0;
-  background-color: #FBF9F6;
+  background-color: #F1F1ED;
   border-bottom: 1px solid rgba(30, 27, 24, 0.08);
 }
 
@@ -590,7 +590,7 @@
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 0.75rem 0;
 }
 
@@ -599,7 +599,7 @@
   font-size: 1.85rem;
   font-weight: 500;
   line-height: 1.2;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 1rem 0;
 }
 
@@ -607,7 +607,7 @@
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
   font-size: 0.9rem;
   line-height: 1.6;
-  color: #4A4641;
+  color: #545A6D;
   margin: 0 0 1.25rem 0;
 }
 
@@ -619,21 +619,21 @@
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   text-decoration: none;
-  border-bottom: 1px solid #1E1B18;
+  border-bottom: 1px solid #231F20;
   padding-bottom: 0.35rem;
   align-self: flex-start;
   transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .smm-invest-btn:hover {
-  color: #A37F5D;
-  border-color: #A37F5D;
+  color: #545A6D;
+  border-color: #545A6D;
 }
 
 .smm-proof-box {
-  border-left: 2px solid #1E1B18;
+  border-left: 2px solid #231F20;
   padding: 1rem 0 1rem 2.5rem;
   display: flex;
   flex-direction: column;
@@ -647,7 +647,7 @@
   line-height: 1.75;
   letter-spacing: normal;
   text-transform: none !important;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0 0 1rem 0;
 }
 
@@ -656,7 +656,7 @@
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #6E6861;
+  color: #7A808B;
 }
 
 /* --------------------------------------------------------------------------
@@ -664,7 +664,7 @@
 -------------------------------------------------------------------------- */
 .smm-faq-section {
   padding: 4.5rem 0;
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   border-bottom: 1px solid rgba(30, 27, 24, 0.08);
 }
 
@@ -679,7 +679,7 @@
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #1E1B18;
+  color: #231F20;
   margin: 0;
 }
 
@@ -705,13 +705,13 @@
   font-family: inherit;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #1E1B18;
+  color: #231F20;
   cursor: pointer;
   transition: color 0.2s ease;
 }
 
 .smm-faq-trigger:hover {
-  color: #A37F5D;
+  color: #545A6D;
 }
 
 .smm-faq-icon {
@@ -729,7 +729,7 @@
   padding: 0 0 1.25rem 0;
   font-size: 0.875rem;
   line-height: 1.6;
-  color: #55514C;
+  color: #545A6D;
 }
 
 .smm-faq-body p {
@@ -739,11 +739,11 @@
 
 /* --------------------------------------------------------------------------
    SECTION 9: FINAL BOTTOM CTA
-   Split layout: left photograph, right solid black `#1E1B18` box
+   Split layout: left photograph, right solid black `#231F20` box
 -------------------------------------------------------------------------- */
 .smm-cta-section {
   padding: 0;
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
 }
 
 .smm-cta-split {
@@ -767,7 +767,7 @@
 }
 
 .smm-cta-black-box {
-  background-color: #1E1B18;
+  background-color: #231F20;
   color: #FFFFFF;
   padding: 3.5rem 3rem;
   display: flex;
@@ -803,8 +803,8 @@
 }
 
 .smm-cta-button:hover {
-  background-color: #FFFFFF;
-  color: #1E1B18;
+  background-color: #FDFDFC;
+  color: #231F20;
   border-color: #FFFFFF;
 }
 

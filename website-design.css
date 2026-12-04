@@ -15,15 +15,15 @@
 }
 
 :root {
-  --wdp-dark: #1E1B18;
-  --wdp-body: #55514C;
-  --wdp-muted: #7A7570;
+  --wdp-dark: #231F20;
+  --wdp-body: #545A6D;
+  --wdp-muted: #7A808B;
   --wdp-border: rgba(30, 27, 24, 0.14);
   --wdp-border-dark: rgba(30, 27, 24, 0.45);
   --wdp-border-subtle: rgba(30, 27, 24, 0.08);
-  --wdp-bg: #FFFFFF;
-  --wdp-bg-warm: #FAF8F5;
-  --wdp-bg-dark: #191816;
+  --wdp-bg: #FDFDFC;
+  --wdp-bg-warm: #F1F1ED;
+  --wdp-bg-dark: #231F20;
   --font-wdp-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-wdp-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
   --font-wdp-mono: "Lekton", "Courier Prime", monospace;
@@ -166,7 +166,7 @@
 .wdp-hero-media {
   position: relative;
   width: 100%;
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
   border: 1px solid var(--wdp-border);
   overflow: hidden;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
@@ -263,7 +263,7 @@
 .wdp-details-media {
   position: relative;
   width: 100%;
-  background-color: #F5F3EF;
+  background-color: #F1F1ED;
   border: 1px solid var(--wdp-border);
   overflow: hidden;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
@@ -461,7 +461,7 @@
 }
 
 .wdp-faq-trigger:hover {
-  color: #000000;
+  color: #231F20;
 }
 
 .wdp-faq-trigger span:first-child {
@@ -595,7 +595,7 @@
 }
 
 .wdp-investment-btn:hover {
-  background: #FFFFFF;
+  background: #FDFDFC;
   color: var(--wdp-dark);
   border-color: #FFFFFF;
 }

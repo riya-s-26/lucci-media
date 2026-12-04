@@ -15,16 +15,16 @@
 }
 
 :root {
-  --work-dark: #1E1B18;
-  --work-body: #55514C;
-  --work-muted: #7A7570;
-  --work-accent: #A37F5D;
+  --work-dark: #231F20;
+  --work-body: #545A6D;
+  --work-muted: #7A808B;
+  --work-accent: #545A6D;
   --work-border: rgba(30, 27, 24, 0.14);
   --work-border-subtle: rgba(30, 27, 24, 0.08);
   --work-border-dark: rgba(30, 27, 24, 0.50);
-  --work-bg: #FFFFFF;
-  --work-bg-warm: #FBF9F6;
-  --work-bg-dark: #191816;
+  --work-bg: #FDFDFC;
+  --work-bg-warm: #F1F1ED;
+  --work-bg-dark: #231F20;
   --font-work-heading: 'ShapiroWideRegular', 'Montserrat', sans-serif;
   --font-work-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
   --font-work-mono: "Lekton", "Courier Prime", monospace;
@@ -193,7 +193,7 @@ span.work-eyebrow,
   width: 100%;
   aspect-ratio: 2 / 3;
   overflow: hidden;
-  background-color: #F5F4F0;
+  background-color: #F1F1ED;
   border: 1px solid var(--work-border-subtle);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
 }
@@ -324,7 +324,7 @@ span.work-eyebrow,
 @supports not selector(::-webkit-scrollbar) {
   .work-video-playlist {
     scrollbar-width: thin;
-    scrollbar-color: rgba(163, 127, 93, 0.5) rgba(163, 127, 93, 0.08);
+    scrollbar-color: rgba(84, 90, 109, 0.5) rgba(84, 90, 109, 0.08);
   }
 }
 
@@ -333,17 +333,17 @@ span.work-eyebrow,
 }
 
 .work-video-playlist::-webkit-scrollbar-track {
-  background: rgba(163, 127, 93, 0.08);
+  background: rgba(84, 90, 109, 0.08);
   border-radius: 4px;
 }
 
 .work-video-playlist::-webkit-scrollbar-thumb {
-  background: rgba(163, 127, 93, 0.45);
+  background: rgba(84, 90, 109, 0.45);
   border-radius: 4px;
 }
 
 .work-video-playlist::-webkit-scrollbar-thumb:hover {
-  background: rgba(163, 127, 93, 0.7);
+  background: rgba(84, 90, 109, 0.7);
 }
 
 .work-playlist-item {
@@ -352,7 +352,7 @@ span.work-eyebrow,
   flex-shrink: 0;
   gap: 1.15rem;
   padding: 1rem 1.25rem;
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   border: 1px solid var(--work-border-subtle);
   border-radius: 8px;
   cursor: pointer;
@@ -364,9 +364,9 @@ span.work-eyebrow,
 
 .work-playlist-item:hover,
 .work-playlist-item.is-active {
-  background-color: #F5EBE1;
-  border-color: rgba(163, 127, 93, 0.35);
-  box-shadow: 0 4px 16px rgba(163, 127, 93, 0.08);
+  background-color: #F1F1ED;
+  border-color: rgba(84, 90, 109, 0.35);
+  box-shadow: 0 4px 16px rgba(84, 90, 109, 0.08);
 }
 
 .work-playlist-item:focus-visible {
@@ -702,7 +702,7 @@ span.work-eyebrow,
 }
 
 .work-bottom-cta-btn:hover {
-  background-color: #FFFFFF;
+  background-color: #FDFDFC;
   color: var(--work-dark) !important;
 }
 
