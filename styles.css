@@ -4522,7 +4522,7 @@ h2 em {
 }
 
 .tsa-service-title::after {
-  content: "Ã¢â€ â€™";
+  content: "\2192";
   display: inline-block;
   font-family: var(--sans);
   font-weight: 300;
