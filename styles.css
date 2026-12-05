@@ -6493,3 +6493,76 @@ p,
 .cs-desc {
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif !important;
 }
+
+
+/* ==========================================================================
+   HOMEPAGE SHOP TEASER SECTION (.shop-teaser-*)
+   ========================================================================== */
+.shop-teaser-section {
+  background: #F1F1ED;
+  border-top: 1px solid rgba(35, 31, 32, 0.12);
+  border-bottom: 1px solid rgba(35, 31, 32, 0.12);
+  padding: clamp(56px, 7vw, 96px) 0;
+}
+
+.shop-teaser-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.shop-teaser-eyebrow {
+  font-family: var(--label);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #7A808B;
+  margin: 0 0 14px 0;
+}
+
+.shop-teaser-title {
+  font-family: 'ShapiroWideRegular', var(--sans);
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: #231F20;
+  margin: 0 0 14px 0;
+  max-width: 680px;
+}
+
+.shop-teaser-body {
+  font-family: var(--sans);
+  font-size: clamp(13.5px, 1.1vw, 15px);
+  line-height: 1.65;
+  color: #545A6D;
+  margin: 0 0 28px 0;
+  max-width: 520px;
+}
+
+.shop-teaser-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  background: #231F20;
+  color: #FFFFFF;
+  border: 1px solid #231F20;
+  font-family: var(--label);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.22s ease, transform 0.2s ease;
+}
+
+.shop-teaser-btn:hover {
+  background: #323232;
+  border-color: #323232;
+  transform: translateY(-1px);
+}
