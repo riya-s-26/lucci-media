@@ -163,8 +163,8 @@
 }
 
 .shop-card--bundle {
-  background: #F1F1ED;
-  border-color: #231F20;
+  background: #FDFDFC;
+  border-color: rgba(35, 31, 32, 0.16);
 }
 
 .shop-preview-placeholder {
@@ -182,7 +182,7 @@
 }
 
 .shop-card--bundle .shop-preview-placeholder {
-  background: #FDFDFC;
+  background: #F1F1ED;
 }
 
 .shop-preview-tag {
