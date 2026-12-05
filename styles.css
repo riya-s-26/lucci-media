@@ -40,6 +40,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "It's October 3rd";
+  src: url("assets/fonts/its-october-3rd-regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 /* Non-brand Courier Prime, Tesla, Hello January @font-face rules removed */
 
 :root {
@@ -63,7 +71,7 @@
   --serif: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   --label: "Lekton", "Courier New", monospace;
   --typewriter: "Lekton", "Courier New", monospace;
-  --script: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --script: "It's October 3rd", cursive;
   --page: min(1240px, calc(100% - 96px));
   --ease: cubic-bezier(.22, .72, .2, 1);
 }
@@ -2373,7 +2381,7 @@ h2 em {
 .city-card-caption,
 .city-polaroid-caption {
   margin-top: 18px;
-  font-family: 'ShapiroWideRegular', var(--sans);
+  font-family: var(--script);
   font-size: clamp(24px, 2.5vw, 32px);
   color: #FFFFFF;
   letter-spacing: 0.02em;
@@ -2505,7 +2513,7 @@ h2 em {
 }
 
 .tsa-testimonial-signature {
-  font-family: 'ShapiroWideRegular', var(--sans);
+  font-family: var(--script);
   font-size: clamp(28px, 3.4vw, 42px);
   color: #231F20;
   letter-spacing: 0.02em;
@@ -2991,7 +2999,7 @@ h2 em {
 }
 
 .footer-script {
-  font-family: 'ShapiroWideRegular', var(--sans) !important;
+  font-family: var(--script) !important;
   font-size: clamp(24px, 2.8vw, 36px);
   color: #323232;
   letter-spacing: 0.02em;
