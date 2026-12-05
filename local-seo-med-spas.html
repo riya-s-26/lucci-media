@@ -36,7 +36,22 @@
       object-position: center 75% !important;
     }
     .local-seo-cta-img {
+      width: 100% !important;
+      height: 100% !important;
+      min-height: 280px !important;
+      max-height: 460px !important;
       object-fit: contain !important;
+      object-position: center center !important;
+      display: block !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+    @media (max-width: 768px) {
+      .local-seo-cta-img {
+        min-height: 240px !important;
+        max-height: 360px !important;
+        height: auto !important;
+      }
     }
   </style>
 
@@ -546,7 +561,7 @@
                class="local-seo-cta-img"
                width="682" 
                height="1024" 
-               loading="lazy">
+               loading="eager">
         </div>
         <div class="smm-cta-black-box">
           <h2 class="smm-cta-headline">RANK FOR WHAT YOU'RE BEST AT.</h2>
