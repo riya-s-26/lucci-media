@@ -199,7 +199,34 @@
               autocomplete="organization">
           </div>
 
-          <!-- Field 3: Website and Instagram handle -->
+          <!-- Field 3: Email address -->
+          <div class="inquiry-field-group" id="group-email">
+            <label for="email" class="inquiry-label">EMAIL ADDRESS</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="inquiry-input"
+              placeholder="you@yourbrand.com"
+              required
+              autocomplete="email">
+          </div>
+
+          <!-- Field 4: Phone number -->
+          <div class="inquiry-field-group" id="group-phone">
+            <label for="phone" class="inquiry-label">PHONE NUMBER</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              class="inquiry-input"
+              placeholder="+1 (555) 123-4567"
+              required
+              autocomplete="tel"
+              inputmode="tel">
+          </div>
+
+          <!-- Field 5: Website and Instagram handle -->
           <div class="inquiry-field-group" id="group-website_handle">
             <label for="website_handle" class="inquiry-label">WEBSITE AND INSTAGRAM HANDLE</label>
             <input
@@ -495,17 +522,22 @@
 
         // Remove any previous error markings
         form.querySelectorAll('.has-error').forEach(el => el.classList.remove('has-error'));
+        form.querySelectorAll('[aria-invalid="true"]').forEach(el => el.removeAttribute('aria-invalid'));
         form.querySelectorAll('.field-error-msg').forEach(el => el.remove());
 
         const nameInput = document.getElementById('name');
         const brandInput = document.getElementById('brand_name');
+        const emailInput = document.getElementById('email');
+        const phoneInput = document.getElementById('phone');
         let isValid = true;
 
         function markError(input, message) {
           const group = input.closest('.inquiry-field-group') || input.parentElement;
           group.classList.add('has-error');
+          input.setAttribute('aria-invalid', 'true');
           const error = document.createElement('span');
           error.className = 'field-error-msg';
+          error.setAttribute('role', 'alert');
           error.textContent = message;
           group.appendChild(error);
           isValid = false;
@@ -517,6 +549,22 @@
 
         if (!brandInput.value.trim()) {
           markError(brandInput, 'Please enter your brand name.');
+        }
+
+        const emailValue = emailInput.value.trim();
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+        if (!emailValue) {
+          markError(emailInput, 'Please enter your email address.');
+        } else if (!emailPattern.test(emailValue)) {
+          markError(emailInput, 'Please enter a valid email address.');
+        }
+
+        const phoneValue = phoneInput.value.trim();
+        const phoneDigits = phoneValue.replace(/\D/g, '');
+        if (!phoneValue) {
+          markError(phoneInput, 'Please enter your phone number.');
+        } else if (!/^[+\d\s().-]+$/.test(phoneValue) || phoneDigits.length < 7 || phoneDigits.length > 15) {
+          markError(phoneInput, 'Please enter a valid phone number (including country code if international).');
         }
 
         if (!isValid) {
@@ -548,7 +596,17 @@
           try {
             const backupEntries = JSON.parse(localStorage.getItem('lucci_inquiries') || '[]');
             const entry = {};
-            formData.forEach(function (value, key) { entry[key] = value; });
+            formData.forEach(function (value, key) {
+              const normalizedKey = key.endsWith('[]') ? key.slice(0, -2) : key;
+              if (key.endsWith('[]')) {
+                if (!Array.isArray(entry[normalizedKey])) {
+                  entry[normalizedKey] = [];
+                }
+                entry[normalizedKey].push(value);
+              } else {
+                entry[normalizedKey] = value;
+              }
+            });
             entry.timestamp = new Date().toISOString();
             backupEntries.push(entry);
             localStorage.setItem('lucci_inquiries', JSON.stringify(backupEntries));

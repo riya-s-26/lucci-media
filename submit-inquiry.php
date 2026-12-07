@@ -17,23 +17,50 @@ if (empty($input)) {
 }
 
 // Validate primary required fields
-$name = trim($input['name'] ?? '');
+$name  = trim($input['name'] ?? '');
 $brand = trim($input['brand_name'] ?? '');
+$email = trim($input['email'] ?? '');
+$phone = trim($input['phone'] ?? '');
 
-if (empty($name) || empty($brand)) {
+if (empty($name) || empty($brand) || empty($email) || empty($phone)) {
     http_response_code(422);
     echo json_encode(['success' => false, 'error' => 'Please fill in all required fields.']);
     exit;
+}
+
+if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    http_response_code(422);
+    echo json_encode(['success' => false, 'error' => 'Please enter a valid email address.']);
+    exit;
+}
+
+$phoneDigits = preg_replace('/\D+/', '', $phone);
+if (!preg_match('/^[+\d\s().-]+$/', $phone) || strlen($phoneDigits) < 7 || strlen($phoneDigits) > 15) {
+    http_response_code(422);
+    echo json_encode(['success' => false, 'error' => 'Please enter a valid phone number.']);
+    exit;
+}
+
+$rawInterest = $input['interest'] ?? [];
+if (is_array($rawInterest)) {
+    $interest = array_values(array_filter(array_map('trim', $rawInterest), function ($val) {
+        return $val !== '';
+    }));
+} else {
+    $trimmedInterest = trim((string) $rawInterest);
+    $interest = $trimmedInterest !== '' ? [$trimmedInterest] : [];
 }
 
 $logEntry = [
     'timestamp'        => date('c'),
     'name'             => $name,
     'brand_name'       => $brand,
+    'email'            => $email,
+    'phone'            => $phone,
     'website_handle'   => trim($input['website_handle'] ?? ''),
     'location'         => trim($input['location'] ?? ''),
     'brand_type'       => trim($input['brand_type'] ?? ''),
-    'interest'         => trim($input['interest'] ?? ''),
+    'interest'         => $interest,
     'monthly_revenue'  => trim($input['monthly_revenue'] ?? ''),
     'marketing_budget' => trim($input['marketing_budget'] ?? ''),
     'start_date'       => trim($input['start_date'] ?? ''),
