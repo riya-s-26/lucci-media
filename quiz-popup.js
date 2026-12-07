@@ -1,28 +1,21 @@
 /* Lucci Media: "Find Your Fit" quiz pop-up.
-   Add to every page, right before the closing body tag, as a script tag
-   whose src is "quiz-popup.js" (with defer).
-   It shows once per visitor every 7 days, after 10 seconds or halfway down the page, whichever comes first.
-   It never shows on the quiz page itself. */
+   Add to every regular page, right before the closing body tag, as a script tag
+   whose src is "/lucci-media/quiz-popup.js?v=every-page-popup-2" (with defer).
+   Appears once per page load as soon as the DOM is ready.
+   Never shows on the quiz page itself. */
 (function () {
-  var QUIZ_URL = location.pathname.indexOf("/lucci-media/") === 0 ? "/lucci-media/find-your-fit.html" : "/find-your-fit.html";   // the quiz landing page
-  var DELAY_MS = 3000;                   // show after this long on the page...
-  var SCROLL_SHARE = 0.5;                // ...or once they've scrolled this far
-  var SNOOZE_DAYS = 7;                   // don't show again for this many days after it's closed
-  var KEY = "lucciQuizPopup";
+  var QUIZ_URL = location.pathname.indexOf("/lucci-media/") === 0
+    ? "https://riya-s-26.github.io/lucci-media/find-your-fit.html"
+    : "find-your-fit.html";
 
   if (location.pathname.indexOf("find-your-fit") >= 0) return;
-  try {
-    var last = +localStorage.getItem(KEY) || 0;
-    if (Date.now() - last < SNOOZE_DAYS * 864e5) return;
-  } catch (e) {}
 
   var shown = false;
-  function remember() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} }
 
   function show() {
-    if (shown) return; shown = true;
-    window.removeEventListener("scroll", onScroll);
-    remember();
+    if (shown) return;
+    if (!document.body || !document.head) return;
+    shown = true;
 
     var css = document.createElement("style");
     css.textContent =
@@ -66,10 +59,9 @@
     try { if (window.dataLayer) window.dataLayer.push({ event: "lucci_quiz_popup_shown" }); } catch (e) {}
   }
 
-  function onScroll() {
-    var max = document.documentElement.scrollHeight - innerHeight;
-    if (max > 0 && scrollY / max >= SCROLL_SHARE) show();
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", show, { once: true });
+  } else {
+    show();
   }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  setTimeout(show, DELAY_MS);
 })();
