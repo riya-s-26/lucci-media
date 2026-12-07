@@ -4,12 +4,11 @@
    It shows once per visitor every 7 days, after 10 seconds or halfway down the page, whichever comes first.
    It never shows on the quiz page itself. */
 (function () {
-  var QUIZ_URL = "find-your-fit.html";   // the quiz landing page
+  var QUIZ_URL = location.pathname.indexOf("/lucci-media/") === 0 ? "/lucci-media/find-your-fit.html" : "/find-your-fit.html";   // the quiz landing page
   var DELAY_MS = 3000;                   // show after this long on the page...
   var SCROLL_SHARE = 0.5;                // ...or once they've scrolled this far
   var SNOOZE_DAYS = 7;                   // don't show again for this many days after it's closed
-  var pageKey = (location.pathname || "/").replace(/\/index\.html$/i, "/").replace(/\/+$/, "") || "/";
-  var KEY = "lucciQuizPopup:" + pageKey;
+  var KEY = "lucciQuizPopup";
 
   if (location.pathname.indexOf("find-your-fit") >= 0) return;
   try {
