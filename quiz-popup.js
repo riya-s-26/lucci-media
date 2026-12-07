@@ -8,7 +8,8 @@
   var DELAY_MS = 3000;                   // show after this long on the page...
   var SCROLL_SHARE = 0.5;                // ...or once they've scrolled this far
   var SNOOZE_DAYS = 7;                   // don't show again for this many days after it's closed
-  var KEY = "lucciQuizPopup";
+  var pageKey = (location.pathname || "/").replace(/\/index\.html$/i, "/").replace(/\/+$/, "") || "/";
+  var KEY = "lucciQuizPopup:" + pageKey;
 
   if (location.pathname.indexOf("find-your-fit") >= 0) return;
   try {
