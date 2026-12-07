@@ -14,6 +14,34 @@
   <link rel="preload" href="assets/fonts/shapirowide-regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="styles.css?v=40.0">
   <link rel="stylesheet" href="shop.css?v=1.0">
+  <style>
+    .shop-preview-placeholder.has-image {
+      padding: 0;
+      border: 1px solid rgba(35, 31, 32, 0.16);
+      background: #231F20;
+      overflow: hidden;
+    }
+
+    .shop-preview-placeholder.has-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .shop-story-slot.has-image {
+      padding: 0;
+      border: 1px solid rgba(35, 31, 32, 0.14);
+      overflow: hidden;
+    }
+
+    .shop-story-slot.has-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
   <script>document.documentElement.classList.add('js');</script>
   <script src="assets/vendor/lenis.min.js"></script>
   <script src="script.js?v=26.0" defer></script>
@@ -150,10 +178,8 @@
 
           <!-- Product Card 1: Build Your Brand World -->
           <article class="shop-card">
-            <!-- TODO: Replace placeholder with client Build Your Brand World cover thumbnail -->
-            <div class="shop-preview-placeholder" aria-label="Build Your Brand World cover preview pending">
-              <span class="shop-preview-tag">[ COVER PREVIEW PENDING ]</span>
-              <span class="shop-preview-title">Build Your Brand World</span>
+            <div class="shop-preview-placeholder has-image">
+              <img src="assets/shop/guide-1-build-your-brand-world-wide.png" alt="Build Your Brand World 26-page workbook preview" width="1920" height="1080">
             </div>
             <p class="shop-card-label">[ WORKBOOK · 26 PAGES ]</p>
             <h3 class="shop-card-title">BUILD YOUR BRAND WORLD</h3>
@@ -175,7 +201,6 @@
               <strong>For:</strong> injectors, estheticians, brow, lash and PMU artists, hairstylists, med spas, spray tan studios
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$77</p>
               <a class="shop-card-cta is-pending" data-guide-key="workbook" aria-disabled="true">GET THE WORKBOOK</a>
               <p class="shop-card-pending-note">Checkout link coming soon</p>
             </div>
@@ -183,10 +208,8 @@
 
           <!-- Product Card 2: The Content Day Kit -->
           <article class="shop-card">
-            <!-- TODO: Replace placeholder with client Content Day Kit cover thumbnail -->
-            <div class="shop-preview-placeholder" aria-label="The Content Day Kit cover preview pending">
-              <span class="shop-preview-tag">[ COVER PREVIEW PENDING ]</span>
-              <span class="shop-preview-title">The Content Day Kit</span>
+            <div class="shop-preview-placeholder has-image">
+              <img src="assets/shop/guide-2-content-day-kit-wide.png" alt="The Content Day Kit 40-page PDF preview" width="1920" height="1080">
             </div>
             <p class="shop-card-label">[ KIT · 40 PAGES ]</p>
             <h3 class="shop-card-title">THE CONTENT DAY KIT</h3>
@@ -207,7 +230,6 @@
               <li>A 30-day posting map, a stories plan and a monthly review</li>
             </ul>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$87</p>
               <a class="shop-card-cta is-pending" data-guide-key="contentDayKit" aria-disabled="true">GET THE KIT</a>
               <p class="shop-card-pending-note">Checkout link coming soon</p>
             </div>
@@ -215,10 +237,8 @@
 
           <!-- Product Card 3: Bundle -->
           <article class="shop-card shop-card--bundle">
-            <!-- TODO: Replace placeholder with client Bundle preview thumbnail -->
-            <div class="shop-preview-placeholder" aria-label="Brand World + Content Day Kit bundle preview pending">
-              <span class="shop-preview-tag">[ BUNDLE PREVIEW PENDING ]</span>
-              <span class="shop-preview-title">Brand World + Content Day Kit</span>
+            <div class="shop-preview-placeholder has-image">
+              <img src="assets/shop/guide-3-bundle-wide.png" alt="Brand World + Content Day Kit bundle preview" width="1920" height="1080">
             </div>
             <p class="shop-card-label">[ BUNDLE ]</p>
             <h3 class="shop-card-title">BRAND WORLD + CONTENT DAY KIT</h3>
@@ -239,7 +259,6 @@
               </div>
             </div>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$97 (save $67)</p>
               <a class="shop-card-cta is-pending" data-guide-key="bundle" aria-disabled="true">GET THE BUNDLE</a>
               <p class="shop-card-pending-note">Checkout link coming soon</p>
             </div>
@@ -266,134 +285,120 @@
 
           <!-- Card 1: Injectors -->
           <article class="shop-card">
-            <!-- TODO: Replace with client Injectors Story mockups -->
-            <div class="shop-template-preview" aria-label="Injectors story mockups pending">
-              <div class="shop-story-slot">Story 01</div>
-              <div class="shop-story-slot">Story 02</div>
-              <div class="shop-story-slot">Story 03</div>
+            <div class="shop-template-preview">
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-1-injectors-story-01.jpg" alt="Injectors Instagram Story template 01" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-1-injectors-story-02.jpg" alt="Injectors Instagram Story template 02" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-1-injectors-story-03.jpg" alt="Injectors Instagram Story template 03" width="1080" height="1920" loading="lazy"></div>
             </div>
             <h3 class="shop-card-title">INJECTORS · 40 TEMPLATES</h3>
             <p class="shop-card-desc">
               For nurse injectors and med spas. Treatment spotlights, before and afters, service menus, FAQs, aftercare and openings for tox, filler, PRF, Sculptra and more.
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$90</p>
-              <a href="https://stan.store/Luccimedia/p/get-the-injectors-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP INJECTORS · $90</a>
+              <a href="https://stan.store/Luccimedia/p/get-the-injectors-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP INJECTORS</a>
             </div>
           </article>
 
           <!-- Card 2: Estheticians -->
           <article class="shop-card">
-            <!-- TODO: Replace with client Estheticians Story mockups -->
-            <div class="shop-template-preview" aria-label="Estheticians story mockups pending">
-              <div class="shop-story-slot">Story 01</div>
-              <div class="shop-story-slot">Story 02</div>
-              <div class="shop-story-slot">Story 03</div>
+            <div class="shop-template-preview">
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-2-estheticians-story-01.jpg" alt="Estheticians Instagram Story template 01" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-2-estheticians-story-02.jpg" alt="Estheticians Instagram Story template 02" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-2-estheticians-story-03.jpg" alt="Estheticians Instagram Story template 03" width="1080" height="1920" loading="lazy"></div>
             </div>
             <h3 class="shop-card-title">ESTHETICIANS · 40 TEMPLATES</h3>
             <p class="shop-card-desc">
               Treatment spotlights, skin tips, before and afters, routines, specials and appointment reminders for facials, peels and skin services.
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$90</p>
-              <a href="https://stan.store/Luccimedia/p/get-the-esthetician-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP ESTHETICIANS · $90</a>
+              <a href="https://stan.store/Luccimedia/p/get-the-esthetician-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP ESTHETICIANS</a>
             </div>
           </article>
 
           <!-- Card 3: Lash Artists -->
           <article class="shop-card">
-            <!-- TODO: Replace with client Lash Artists Story mockups -->
-            <div class="shop-template-preview" aria-label="Lash Artists story mockups pending">
-              <div class="shop-story-slot">Story 01</div>
-              <div class="shop-story-slot">Story 02</div>
-              <div class="shop-story-slot">Story 03</div>
+            <div class="shop-template-preview">
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-3-lash-artists-story-01.jpg" alt="Lash Artists Instagram Story template 01" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-3-lash-artists-story-02.jpg" alt="Lash Artists Instagram Story template 02" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-3-lash-artists-story-03.jpg" alt="Lash Artists Instagram Story template 03" width="1080" height="1920" loading="lazy"></div>
             </div>
             <h3 class="shop-card-title">LASH ARTISTS · 37 TEMPLATES</h3>
             <p class="shop-card-desc">
               New sets, fills and openings, lash care and retention tips, before and afters, and training promos.
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$90</p>
-              <a href="https://stan.store/Luccimedia/p/get-the-lash-artist-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP LASH · $90</a>
+              <a href="https://stan.store/Luccimedia/p/get-the-lash-artist-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP LASH</a>
             </div>
           </article>
 
           <!-- Card 4: Brow Artists -->
           <article class="shop-card">
-            <!-- TODO: Replace with client Brow Artists Story mockups -->
-            <div class="shop-template-preview" aria-label="Brow Artists story mockups pending">
-              <div class="shop-story-slot">Story 01</div>
-              <div class="shop-story-slot">Story 02</div>
-              <div class="shop-story-slot">Story 03</div>
+            <div class="shop-template-preview">
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-4-brow-artists-story-01.jpg" alt="Brow Artists Instagram Story template 01" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-4-brow-artists-story-02.jpg" alt="Brow Artists Instagram Story template 02" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-4-brow-artists-story-03.jpg" alt="Brow Artists Instagram Story template 03" width="1080" height="1920" loading="lazy"></div>
             </div>
             <h3 class="shop-card-title">BROW ARTISTS · 40 TEMPLATES</h3>
             <p class="shop-card-desc">
               Lamination, tint, stain and microblading spotlights, before and afters, brow care tips and availability.
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$90</p>
-              <a href="https://stan.store/Luccimedia/p/get-the-brow-artist-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP BROW · $90</a>
+              <a href="https://stan.store/Luccimedia/p/get-the-brow-artist-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP BROW</a>
             </div>
           </article>
 
           <!-- Card 5: Hairstylists -->
           <article class="shop-card">
-            <!-- TODO: Replace with client Hairstylists Story mockups -->
-            <div class="shop-template-preview" aria-label="Hairstylists story mockups pending">
-              <div class="shop-story-slot">Story 01</div>
-              <div class="shop-story-slot">Story 02</div>
-              <div class="shop-story-slot">Story 03</div>
+            <div class="shop-template-preview">
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-5-hairstylists-story-01.jpg" alt="Hairstylists Instagram Story template 01" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-5-hairstylists-story-02.jpg" alt="Hairstylists Instagram Story template 02" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-5-hairstylists-story-03.jpg" alt="Hairstylists Instagram Story template 03" width="1080" height="1920" loading="lazy"></div>
             </div>
             <h3 class="shop-card-title">HAIRSTYLISTS · 37 TEMPLATES</h3>
             <p class="shop-card-desc">
               Last-minute openings, transformations, hair care tips, specials and seasonal offers.
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$90</p>
-              <a href="https://stan.store/Luccimedia/p/get-the-hairdresser-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP HAIR · $90</a>
+              <a href="https://stan.store/Luccimedia/p/get-the-hairdresser-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP HAIR</a>
             </div>
           </article>
 
           <!-- Card 6: Makeup Artists -->
           <article class="shop-card">
-            <!-- TODO: Replace with client Makeup Artists Story mockups -->
-            <div class="shop-template-preview" aria-label="Makeup Artists story mockups pending">
-              <div class="shop-story-slot">Story 01</div>
-              <div class="shop-story-slot">Story 02</div>
-              <div class="shop-story-slot">Story 03</div>
+            <div class="shop-template-preview">
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-6-makeup-artists-story-01.jpg" alt="Makeup Artists Instagram Story template 01" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-6-makeup-artists-story-02.jpg" alt="Makeup Artists Instagram Story template 02" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-6-makeup-artists-story-03.jpg" alt="Makeup Artists Instagram Story template 03" width="1080" height="1920" loading="lazy"></div>
             </div>
             <h3 class="shop-card-title">MAKEUP ARTISTS · 40 TEMPLATES</h3>
             <p class="shop-card-desc">
               Bridal and glam features, availability updates, face charts, prep and aftercare tips, and before and afters.
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$90</p>
-              <a href="https://stan.store/Luccimedia/p/get-the-makeup-artist-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP MAKEUP · $90</a>
+              <a href="https://stan.store/Luccimedia/p/get-the-makeup-artist-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP MAKEUP</a>
             </div>
           </article>
 
           <!-- Card 7: Essentials -->
           <article class="shop-card">
-            <!-- TODO: Replace with client Essentials Story mockups -->
-            <div class="shop-template-preview" aria-label="Essentials story mockups pending">
-              <div class="shop-story-slot">Story 01</div>
-              <div class="shop-story-slot">Story 02</div>
-              <div class="shop-story-slot">Story 03</div>
+            <div class="shop-template-preview">
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-7-essentials-story-01.jpg" alt="Essentials Instagram Story template 01" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-7-essentials-story-02.jpg" alt="Essentials Instagram Story template 02" width="1080" height="1920" loading="lazy"></div>
+              <div class="shop-story-slot has-image"><img src="assets/shop/template-7-essentials-story-03.jpg" alt="Essentials Instagram Story template 03" width="1080" height="1920" loading="lazy"></div>
             </div>
             <h3 class="shop-card-title">ESSENTIALS · 40 TEMPLATES</h3>
             <p class="shop-card-desc">
               For any beauty or wellness business, including nail techs and studios. Openings, reminders, routines, service menus, testimonials and engagement slides.
             </p>
             <div class="shop-card-footer">
-              <p class="shop-card-price">$90</p>
-              <a href="https://stan.store/Luccimedia/p/get-the-essentials-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP ESSENTIALS · $90</a>
+              <a href="https://stan.store/Luccimedia/p/get-the-essentials-templates-now" target="_blank" rel="noopener noreferrer" class="shop-card-cta">SHOP ESSENTIALS</a>
             </div>
           </article>
 
         </div>
 
         <p class="shop-templates-shared-note">
-          Each pack: before and after layouts, service spotlights, openings, client reminders, tips and more. $90 each.
+          Each pack: before and after layouts, service spotlights, openings, client reminders, tips and more.
         </p>
       </div>
     </section>
@@ -563,9 +568,9 @@
     // Centralized Digital Guide Stan Store URLs
     // TODO: Insert client-supplied direct Stan Store checkout URLs when available
     const LUCCI_SHOP_GUIDE_LINKS = {
-      workbook: '',      // TODO: Build Your Brand World ($77) direct Stan Store URL
-      contentDayKit: '', // TODO: The Content Day Kit ($87) direct Stan Store URL
-      bundle: ''         // TODO: Brand World + Content Day Kit ($97) direct Stan Store URL
+      workbook: '',      // TODO: Build Your Brand World direct Stan Store URL
+      contentDayKit: '', // TODO: The Content Day Kit direct Stan Store URL
+      bundle: ''         // TODO: Brand World + Content Day Kit direct Stan Store URL
     };
 
     document.querySelectorAll('[data-guide-key]').forEach(function (cta) {
