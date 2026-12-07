@@ -357,6 +357,10 @@
   transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.radio-grid-interest .radio-custom {
+  border-radius: 2px;
+}
+
 .inquiry-radio-label:hover .radio-custom {
   border-color: #7A808B;
 }
