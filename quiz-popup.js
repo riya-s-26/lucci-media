@@ -5,7 +5,7 @@
    It never shows on the quiz page itself. */
 (function () {
   var QUIZ_URL = "find-your-fit.html";   // the quiz landing page
-  var DELAY_MS = 10000;                  // show after this long on the page...
+  var DELAY_MS = 3000;                   // show after this long on the page...
   var SCROLL_SHARE = 0.5;                // ...or once they've scrolled this far
   var SNOOZE_DAYS = 7;                   // don't show again for this many days after it's closed
   var KEY = "lucciQuizPopup";
@@ -30,7 +30,7 @@
       "@media(min-width:640px){.lq-pop{align-items:center}}" +
       ".lq-box{position:relative;width:100%;max-width:460px;background:#FDFDFC;color:#231F20;border:1px solid rgba(35,31,32,.14);padding:36px 28px 28px;font:400 15px/1.6 Montserrat,'Helvetica Neue',Arial,sans-serif;animation:lqu .35s ease both}" +
       ".lq-lab{font-family:Lekton,'Courier New',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#545A6D;margin:0}" +
-      ".lq-h{font-family:ShapiroWide,'Arial Black',Arial,sans-serif;font-weight:400;text-transform:uppercase;font-size:24px;line-height:1.15;margin:10px 0 12px}" +
+      ".lq-h{font-family:'ShapiroWideRegular','Montserrat',sans-serif;font-weight:400;text-transform:uppercase;font-size:24px;line-height:1.15;margin:10px 0 12px}" +
       ".lq-p{color:#323232;margin:0 0 22px}" +
       ".lq-go{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;background:#231F20;color:#FDFDFC;text-decoration:none;font:600 13px/1 Montserrat,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;border:1px solid #231F20}" +
       ".lq-go:hover{background:#323232}" +
