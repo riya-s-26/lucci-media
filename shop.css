@@ -356,10 +356,10 @@
 }
 
 .shop-card-cta.is-pending {
-  background: #F1F1ED;
-  color: #7A808B;
-  border-color: rgba(35, 31, 32, 0.2);
-  cursor: not-allowed;
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #000000;
+  cursor: default;
 }
 
 .shop-card-pending-note {
