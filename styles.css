@@ -5971,8 +5971,8 @@ h2 em {
    ========================================================================== */
 .scroll-chapter-hud {
   position: fixed;
-  bottom: 24px;
-  right: 28px;
+  bottom: 80px;
+  right: 24px;
   z-index: 50;
   display: inline-flex;
   align-items: center;
@@ -6030,8 +6030,8 @@ h2 em {
 
 @media (max-width: 760px) {
   .scroll-chapter-hud {
-    bottom: calc(68px + env(safe-area-inset-bottom));
-    right: 14px;
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    right: 16px;
     font-size: 8.5px;
     padding: 6px 12px;
   }
