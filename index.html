@@ -426,7 +426,7 @@
     }
   </style>
   <script>document.documentElement.classList.add('js');</script>
-  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
   <script src="script.js?v=26.0" defer></script>
 
   <!-- Meta Pixel Code -->
@@ -444,8 +444,9 @@
   </script>
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=1985395006178197&ev=PageView&noscript=1"
-  /></noscript>
+  / decoding="async" loading="lazy"></noscript>
   <!-- End Meta Pixel Code -->
+  <link rel="preload" as="image" href="assets/hero-bg-team.webp?v=3.0" fetchpriority="high">
 </head>
 
 <body>
@@ -457,7 +458,7 @@
 
     <header class="site-header" id="top">
     <a class="wordmark" href="index.html" aria-label="Lucci Media, home">
-      <img class="brand-logo" src="assets/lucci-client-logo-black.png" alt="Lucci Media">
+      <img class="brand-logo" src="assets/lucci-client-logo-black.webp" alt="Lucci Media" decoding="async">
     </a>
     <nav class="desktop-nav" aria-label="Main navigation">
       <a href="index.html">HOME</a>
@@ -553,8 +554,8 @@
     <!-- SECTION 01 — HERO -->
     <section class="hero hero--typewriter" id="hero" aria-labelledby="hero-heading">
       <div class="hero-bg-media" aria-hidden="true">
-        <img data-parallax class="hero-bg-img" src="assets/hero-bg-team.jpg?v=3.0" alt="Lucci Media team editorial production"
-          fetchpriority="high">
+        <img data-parallax class="hero-bg-img" src="assets/hero-bg-team.webp?v=3.0" alt="Lucci Media team editorial production"
+          fetchpriority="high" decoding="async">
         <div class="hero-overlay"></div>
       </div>
 
@@ -768,54 +769,54 @@
         <div class="archive-row archive-row--top">
           <div class="archive-track" id="archive-track-top">
             <div class="archive-group">
-              <figure class="archive-card"><img src="assets/archive/top_01.jpg?v=2.0"
-                  alt="Lucci Media behind-the-scenes studio video production" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_02.jpg?v=2.0" alt="Client beauty campaign trio skin close-up"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_03.jpg?v=2.0" alt="Lucci Media branded editorial lookbook cover"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_04.jpg?v=2.0" alt="Client luxury finishing powder product shoot"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_05.jpg?v=2.0" alt="Lucci Media team reviewing brand strategy and moodboards"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_06.jpg?v=2.0" alt="Client precision eyebrow mapping photoshoot"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_07.jpg?v=2.0" alt="Lucci Media branded director chair on set"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_08.jpg?v=2.0" alt="Client med spa aesthetic treatment box styling"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_09.jpg?v=2.0" alt="Lucci Media Sony camera behind-the-scenes frame"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_10.jpg?v=2.0" alt="Client beauty brand group campaign portrait"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_11.jpg?v=2.0" alt="Lucci Media studio laptop and printed campaign proofs"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_12.jpg?v=2.0" alt="Artist wearing gloves at work"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_13.jpg?v=2.0" alt="Lucci Media branded studio production boxes"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_14.jpg" alt="Lucci Media founder seated with laptop and editorial prints"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_15.jpg" alt="Lucci Media founder studio portrait in black blazer"
-                  loading="lazy"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_01.webp?v=2.0"
+                  alt="Lucci Media behind-the-scenes studio video production" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_02.webp?v=2.0" alt="Client beauty campaign trio skin close-up"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_03.webp?v=2.0" alt="Lucci Media branded editorial lookbook cover"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_04.webp?v=2.0" alt="Client luxury finishing powder product shoot"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_05.webp?v=2.0" alt="Lucci Media team reviewing brand strategy and moodboards"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_06.webp?v=2.0" alt="Client precision eyebrow mapping photoshoot"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_07.webp?v=2.0" alt="Lucci Media branded director chair on set"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_08.webp?v=2.0" alt="Client med spa aesthetic treatment box styling"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_09.webp?v=2.0" alt="Lucci Media Sony camera behind-the-scenes frame"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_10.webp?v=2.0" alt="Client beauty brand group campaign portrait"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_11.webp?v=2.0" alt="Lucci Media studio laptop and printed campaign proofs"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_12.webp?v=2.0" alt="Artist wearing gloves at work"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_13.webp?v=2.0" alt="Lucci Media branded studio production boxes"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_14.webp" alt="Lucci Media founder seated with laptop and editorial prints"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_15.webp" alt="Lucci Media founder studio portrait in black blazer"
+                  loading="lazy" decoding="async"></figure>
             </div>
             <!-- Cloned Group for seamless infinite loop -->
             <div class="archive-group" aria-hidden="true">
-              <figure class="archive-card"><img src="assets/archive/top_01.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_02.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_03.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_04.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_05.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_06.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_07.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_08.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_09.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_10.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_11.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_12.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_13.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_14.jpg" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/top_15.jpg" alt="" loading="lazy"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_01.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_02.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_03.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_04.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_05.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_06.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_07.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_08.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_09.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_10.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_11.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_12.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_13.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_14.webp" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/top_15.webp" alt="" loading="lazy" decoding="async"></figure>
             </div>
           </div>
         </div>
@@ -824,54 +825,54 @@
         <div class="archive-row archive-row--bottom">
           <div class="archive-track" id="archive-track-bottom">
             <div class="archive-group">
-              <figure class="archive-card"><img src="assets/archive/bot_01.jpg?v=2.0" alt="Client beauty model eyebrow styling close-up"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_02.jpg?v=2.0" alt="Lucci Media branded laptop and camera flat lay"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_03.jpg?v=2.0" alt="Martini being poured"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_04.jpg?v=2.0" alt="Lucci Media custom brand strategy lookbook"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_05.jpg?v=2.0" alt="Client med spa SkinPen microneedling treatment shoot"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_06.jpg?v=2.0"
-                  alt="Lucci Media sunlit natural-light production studio" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_07.jpg?v=2.0" alt="Client lip blush cosmetic tattooing precision shot"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_08.jpg?v=2.0" alt="Lucci Media founders on set in studio"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_09.jpg?v=2.0" alt="Client brow care kit and coffee flat lay"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_10.jpg?v=2.0" alt="Lucci Media creative direction moodboard wall"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_11.jpg?v=2.0" alt="Client skincare bottles editorial lifestyle shoot"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_12.jpg?v=2.0" alt="Lucci Media photographers shooting tethered on set"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_13.jpg?v=2.0" alt="Client editorial campaign floor pose with prints"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_14.jpg" alt="Lucci Media studio desk with branded boxes and moodboard"
-                  loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_15.jpg" alt="Lucci Media tethered studio lighting and production setup"
-                  loading="lazy"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_01.webp?v=2.0" alt="Client beauty model eyebrow styling close-up"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_02.webp?v=2.0" alt="Lucci Media branded laptop and camera flat lay"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_03.webp?v=2.0" alt="Martini being poured"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_04.webp?v=2.0" alt="Lucci Media custom brand strategy lookbook"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_05.webp?v=2.0" alt="Client med spa SkinPen microneedling treatment shoot"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_06.webp?v=2.0"
+                  alt="Lucci Media sunlit natural-light production studio" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_07.webp?v=2.0" alt="Client lip blush cosmetic tattooing precision shot"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_08.webp?v=2.0" alt="Lucci Media founders on set in studio"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_09.webp?v=2.0" alt="Client brow care kit and coffee flat lay"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_10.webp?v=2.0" alt="Lucci Media creative direction moodboard wall"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_11.webp?v=2.0" alt="Client skincare bottles editorial lifestyle shoot"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_12.webp?v=2.0" alt="Lucci Media photographers shooting tethered on set"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_13.webp?v=2.0" alt="Client editorial campaign floor pose with prints"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_14.webp" alt="Lucci Media studio desk with branded boxes and moodboard"
+                  loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_15.webp" alt="Lucci Media tethered studio lighting and production setup"
+                  loading="lazy" decoding="async"></figure>
             </div>
             <!-- Cloned Group for seamless infinite loop -->
             <div class="archive-group" aria-hidden="true">
-              <figure class="archive-card"><img src="assets/archive/bot_01.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_02.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_03.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_04.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_05.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_06.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_07.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_08.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_09.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_10.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_11.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_12.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_13.jpg?v=2.0" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_14.jpg" alt="" loading="lazy"></figure>
-              <figure class="archive-card"><img src="assets/archive/bot_15.jpg" alt="" loading="lazy"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_01.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_02.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_03.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_04.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_05.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_06.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_07.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_08.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_09.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_10.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_11.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_12.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_13.webp?v=2.0" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_14.webp" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="archive-card"><img src="assets/archive/bot_15.webp" alt="" loading="lazy" decoding="async"></figure>
             </div>
           </div>
         </div>
@@ -885,16 +886,16 @@
         <div class="page-wrap">
           <div class="studio-top-grid" data-reveal>
             <figure class="studio-top-item">
-              <img src="assets/lucci/IMG_8567.jpg" alt="Sony camera previewing beauty campaign shoot on set" width="1320" height="2318" loading="lazy">
+              <img src="assets/lucci/IMG_8567.webp" alt="Sony camera previewing beauty campaign shoot on set" width="1320" height="2318" loading="lazy" decoding="async">
             </figure>
             <figure class="studio-top-item">
-              <img src="assets/lucci/IMG_1727.JPG" alt="Lucci Media tethered studio shoot in progress" width="875" height="1554" loading="lazy">
+              <img src="assets/lucci/IMG_1727.webp" alt="Lucci Media tethered studio shoot in progress" width="875" height="1554" loading="lazy" decoding="async">
             </figure>
             <figure class="studio-top-item">
-              <img src="assets/lucci/IMG_9986.jpg" alt="Social Haus studio production set with lighting and moodboard" width="2774" height="4161" loading="lazy">
+              <img src="assets/lucci/IMG_9986.webp" alt="Social Haus studio production set with lighting and moodboard" width="2774" height="4161" loading="lazy" decoding="async">
             </figure>
             <figure class="studio-top-item">
-              <img src="assets/lucci/IMG_9808.JPG" alt="Lucci shooting on set in Social Haus studio" width="5472" height="3648" loading="lazy">
+              <img src="assets/lucci/IMG_9808.webp" alt="Lucci shooting on set in Social Haus studio" width="5472" height="3648" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -903,7 +904,7 @@
       <!-- Full-Width B&W Background + Centered Rotating Portrait Card -->
       <div class="studio-bw-stage">
         <div class="city-bg-wrap">
-          <img src="assets/lucci/IMG_4072.JPG" alt="Social Haus studio loft with cream sofa and natural light" class="city-bg-img" width="4672" height="7008" loading="lazy">
+          <img src="assets/lucci/IMG_4072.webp" alt="Social Haus studio loft with cream sofa and natural light" class="city-bg-img" width="4672" height="7008" loading="lazy" decoding="async">
           <div class="city-bg-overlay" aria-hidden="true"></div>
         </div>
 
@@ -911,19 +912,19 @@
           <div class="city-showcase-card" data-reveal="image" id="city-polaroid" title="Click to view next photo">
             <div class="city-card-media">
               <div class="city-card-slide is-active" data-city-slide="0">
-                <img src="assets/lucci/lex-camera-onset.jpg" alt="Lex Luciano directing on set with camera" loading="lazy">
+                <img src="assets/lucci/lex-camera-onset.webp" alt="Lex Luciano directing on set with camera" loading="lazy" decoding="async">
               </div>
               <div class="city-card-slide" data-city-slide="1">
-                <img src="assets/lucci/IMG_8567.jpg" alt="Sony camera previewing beauty campaign shoot" width="1320" height="2318" loading="lazy">
+                <img src="assets/lucci/IMG_8567.webp" alt="Sony camera previewing beauty campaign shoot" width="1320" height="2318" loading="lazy" decoding="async">
               </div>
               <div class="city-card-slide" data-city-slide="2">
-                <img src="assets/lucci/IMG_1727.JPG" alt="Lucci Media tethered shoot on set" width="875" height="1554" loading="lazy">
+                <img src="assets/lucci/IMG_1727.webp" alt="Lucci Media tethered shoot on set" width="875" height="1554" loading="lazy" decoding="async">
               </div>
               <div class="city-card-slide" data-city-slide="3">
-                <img src="assets/lucci/IMG_9986.jpg" alt="Social Haus studio lighting and creative board" width="2774" height="4161" loading="lazy">
+                <img src="assets/lucci/IMG_9986.webp" alt="Social Haus studio lighting and creative board" width="2774" height="4161" loading="lazy" decoding="async">
               </div>
               <div class="city-card-slide" data-city-slide="4">
-                <img src="assets/lucci/IMG_9808.JPG" alt="Lucci directing client shoot at Social Haus" width="5472" height="3648" loading="lazy">
+                <img src="assets/lucci/IMG_9808.webp" alt="Lucci directing client shoot at Social Haus" width="5472" height="3648" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="city-card-caption">Home base is Social Haus.</div>
@@ -948,7 +949,7 @@
       <div class="studio-layout page-wrap">
         <div class="studio-image polaroid" data-reveal="image" id="meet-polaroid">
           <img data-parallax src="assets/founder-lex.webp" alt="Lex Luciano on set in her studio, camera in hand"
-            loading="lazy">
+            loading="lazy" decoding="async">
           <span class="studio-image-index">ON SET · SOCIAL HAUS</span>
         </div>
         <div class="studio-copy" data-reveal>
@@ -1044,9 +1045,9 @@
 
     <!-- SECTION 10 — FINAL CTA -->
     <section class="contact-section contact-section--photo" id="contact" aria-labelledby="contact-title">
-      <img class="contact-bg-img" src="assets/lucci/IMG_7627.JPG"
+      <img class="contact-bg-img" src="assets/lucci/IMG_7627.webp"
         alt="Lucci and client in rollers reviewing creative brief on studio wall"
-        width="1536" height="2304" loading="lazy">
+        width="1536" height="2304" loading="lazy" decoding="async">
       <div class="contact-bg-overlay" aria-hidden="true"></div>
 
       <div class="contact-inner page-wrap" data-reveal>
@@ -1079,7 +1080,7 @@
     <!-- 3. Large Horizontal Brand Logo in Footer -->
     <div class="footer-brand-stage page-wrap">
       <div class="footer-logo-stage" aria-label="Lucci Media">
-        <img class="footer-brand-logo" src="assets/lucci-horizontal-logo-black.png?v=2.0" alt="Lucci Media" width="700" height="100">
+        <img class="footer-brand-logo" src="assets/lucci-horizontal-logo-black.png?v=2.0" alt="Lucci Media" width="700" height="100" decoding="async">
       </div>
     </div>
 
