@@ -111,58 +111,6 @@
     revealItems.forEach((item) => item.classList.add('is-visible'));
   }
 
-  // --- HERO TYPEWRITER ANIMATION (The Social Agency inspired word-by-word typewriter) ---
-  const typewriterRoot = document.querySelector('#hero-typewriter');
-  if (typewriterRoot) {
-    const textTarget = typewriterRoot.querySelector('#typewriter-text') || typewriterRoot;
-    const phrases = [
-      'A CREATIVE AND SOCIAL AGENCY FOR BEAUTY, WELLNESS AND LIFESTYLE BRANDS THAT REFUSE TO LOOK LIKE EVERYONE ELSE.',
-      'STRATEGY, CREATIVE DIRECTION AND PRODUCTION UNDER ONE ROOF.',
-      'BUILT FOR BRANDS READY TO BE THE NAME PEOPLE BRING UP FIRST.',
-      'CREATIVE DIRECTION WITH A BUSINESS PLAN BEHIND IT.',
-      'DON\'T FOLLOW INDUSTRY STANDARDS. WORK WITH THE TEAM CREATING THEM.',
-      'PLANNED. PRODUCED. DIRECTED.'
-    ];
-
-    if (reducedMotion) {
-      textTarget.textContent = phrases[0];
-    } else {
-      let phraseIdx = 0;
-      let charIdx = 0;
-      let isDeleting = false;
-      const typeSpeed = 70;
-      const deleteSpeed = 25;
-      const holdTime = 1600;
-      const pauseBeforeNext = 300;
-
-      const typeLoop = () => {
-        const current = phrases[phraseIdx];
-        if (!isDeleting) {
-          textTarget.textContent = current.substring(0, charIdx + 1);
-          charIdx++;
-          if (charIdx === current.length) {
-            isDeleting = true;
-            window.setTimeout(typeLoop, holdTime);
-            return;
-          }
-          window.setTimeout(typeLoop, typeSpeed);
-        } else {
-          textTarget.textContent = current.substring(0, charIdx - 1);
-          charIdx--;
-          if (charIdx === 0) {
-            isDeleting = false;
-            phraseIdx = (phraseIdx + 1) % phrases.length;
-            window.setTimeout(typeLoop, pauseBeforeNext);
-            return;
-          }
-          window.setTimeout(typeLoop, deleteSpeed);
-        }
-      };
-
-      window.setTimeout(typeLoop, 400);
-    }
-  }
-
   const heroVisual = document.querySelector('.hero-visual');
   const heroMain = document.querySelector('[data-hero-image="main"]');
   const heroTop = document.querySelector('[data-hero-image="top"]');
@@ -676,7 +624,7 @@
 
     const startCityCycle = () => {
       if (cityTimer) clearInterval(cityTimer);
-      cityTimer = setInterval(nextCitySlide, 2400);
+      cityTimer = setInterval(nextCitySlide, 3500);
     };
 
     polaroidFrame.addEventListener('mouseenter', () => { isCityPaused = true; });
