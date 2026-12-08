@@ -15,6 +15,32 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="styles.css?v=40.0">
   <link rel="stylesheet" href="about.css?v=33.0">
+  <style>
+    .about-story-pullquote {
+      margin: 0;
+      padding: 6px 0 6px 24px;
+      border-left: 2px solid #231F20;
+      font-family: 'ShapiroWideRegular', var(--sans);
+      font-size: clamp(20px, 2.3vw, 30px);
+      line-height: 1.3;
+      color: #231F20;
+      text-transform: uppercase;
+    }
+
+    .about-team-photo-wrap img.about-team-img-lex {
+      object-position: center 15%;
+    }
+
+    .about-team-photo-wrap img.about-team-img-deandra {
+      object-position: center 4%;
+      transform: scale(1.08);
+      transform-origin: center top;
+    }
+
+    .about-team-photo-wrap:hover img.about-team-img-deandra {
+      transform: scale(1.1);
+    }
+  </style>
   <script>document.documentElement.classList.add('js');</script>
   <script src="assets/vendor/lenis.min.js"></script>
   <script src="script.js?v=26.0" defer></script>
@@ -165,7 +191,7 @@
         </div>
 
         <div class="about-hero-media" data-reveal="image">
-          <img src="assets/about/hero_lex.jpg" alt="Lucci Media professional beauty content photoshoot and model styling on set"
+          <img src="assets/work/TEAM.JPG" alt="Lucci Media team portrait"
             loading="eager">
         </div>
       </div>
@@ -176,21 +202,11 @@
       <div class="page-wrap about-story-layout">
         <div class="about-sec-num" aria-hidden="true">.01 ───</div>
 
-        <!-- 3-Image Collage -->
-        <div class="about-story-collage" data-reveal="image">
-          <div class="about-story-main-img">
-            <img src="assets/about/story_treatment_room.jpg?v=2.0"
-              alt="Lucci Media treatment room with architectural neon arc and serene clinical aesthetic" loading="lazy">
-          </div>
-          <div class="about-story-sub-stack">
-            <div class="about-story-sub-img">
-              <img src="assets/about/story_bottles.jpg" alt="Handbag and accessories flat lay" loading="lazy">
-            </div>
-            <div class="about-story-sub-img">
-              <img src="assets/about/story_cream.jpg" alt="Stationery with an illustration"
-                loading="lazy">
-            </div>
-          </div>
+        <!-- Pull Quote from Founder Story (No Photos) -->
+        <div class="about-story-quote-wrap" data-reveal>
+          <blockquote class="about-story-pullquote">
+            “Before Lucci Media, there was the treatment room.”
+          </blockquote>
         </div>
 
         <!-- Story Text -->
@@ -234,8 +250,8 @@
         </div>
 
         <div class="about-think-media" data-reveal="image">
-          <img src="assets/about/how_we_think_camera.jpg"
-            alt="Glass bubbles with HER lettering" loading="lazy">
+          <img src="assets/work/DSC08037.JPG"
+            alt="Lucci Media moodboard planning session" loading="lazy">
         </div>
       </div>
     </section>
@@ -298,7 +314,7 @@
           <!-- Profile 1: Lex Luciano -->
           <article class="about-team-profile">
             <div class="about-team-photo-wrap">
-              <img src="assets/about/team_lex.jpg" alt="Lex Luciano — Founder + Creative Director" loading="lazy">
+              <img class="about-team-img-lex" src="assets/archive/top_15.jpg" alt="Lex Luciano — Founder + Creative Director" loading="lazy">
             </div>
             <div class="about-team-meta">
               <h3 class="about-team-member-name">LEX LUCIANO</h3>
@@ -332,7 +348,7 @@
           <!-- Profile 4: Deandra -->
           <article class="about-team-profile">
             <div class="about-team-photo-wrap">
-              <img src="assets/about/team_deandra.jpg" alt="Deandra — Account Manager + Community Engagement Specialist" loading="lazy">
+              <img class="about-team-img-deandra" src="assets/about/team_deandra.jpg" alt="Deandra — Account Manager + Community Engagement Specialist" loading="lazy">
             </div>
             <div class="about-team-meta">
               <h3 class="about-team-member-name">DEANDRA</h3>
