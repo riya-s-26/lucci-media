@@ -19,14 +19,29 @@
       margin: 0;
       padding: 0;
       max-width: 720px;
+      min-height: 2.6em;
       font-family: 'ShapiroWideRegular', 'Montserrat', sans-serif !important;
       font-size: clamp(16px, 2vw, 24px) !important;
       font-weight: 400 !important;
       font-style: normal !important;
       line-height: 1.25 !important;
       letter-spacing: 0.01em !important;
+      text-transform: uppercase;
       color: #FFFFFF !important;
       text-align: center;
+    }
+
+    .hero-static-headline .Typewriter__cursor {
+      display: inline-block;
+      margin-left: 2px;
+      font-weight: 300;
+      animation: typewriterBlink 0.85s infinite;
+    }
+
+    @media (max-width: 640px) {
+      .hero-static-headline {
+        min-height: 3.8em;
+      }
     }
 
     .hero-subhead {
@@ -562,7 +577,7 @@
       <div class="hero-content page-wrap">
         <p class="hero-kicker" data-reveal>BEAUTY + WELLNESS AGENCY · EST. 2023</p>
 
-        <h1 class="hero-static-headline" id="hero-heading" data-reveal>We turn beauty and wellness brands into booked out businesses.</h1>
+        <h1 class="hero-static-headline" id="hero-heading" data-reveal aria-label="WE TURN BEAUTY AND WELLNESS BRANDS INTO BOOKED OUT BUSINESSES."><span class="Typewriter__wrapper" id="typewriter-text">WE TURN BEAUTY AND WELLNESS BRANDS INTO BOOKED OUT BUSINESSES.</span><span class="Typewriter__cursor" aria-hidden="true">|</span></h1>
 
         <p class="hero-subhead" data-reveal>Social, content, photography and campaigns for med spas, injectors, estheticians and salons.</p>
 

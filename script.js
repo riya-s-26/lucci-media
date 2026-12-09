@@ -111,6 +111,56 @@
     revealItems.forEach((item) => item.classList.add('is-visible'));
   }
 
+  // --- HERO TYPEWRITER ANIMATION (Original timing, cursor, and loop) ---
+  const typewriterRoot = document.querySelector('#hero-typewriter, #hero-heading');
+  if (typewriterRoot) {
+    const textTarget = typewriterRoot.querySelector('#typewriter-text');
+    if (textTarget) {
+      const initialText = (textTarget.textContent || '').trim().toUpperCase();
+      const phrases = [initialText || 'WE TURN BEAUTY AND WELLNESS BRANDS INTO BOOKED OUT BUSINESSES.'];
+
+      if (reducedMotion) {
+        textTarget.textContent = phrases[0];
+      } else {
+        let phraseIdx = 0;
+        let charIdx = 0;
+        let isDeleting = false;
+        const typeSpeed = 70;
+        const deleteSpeed = 25;
+        const holdTime = 1600;
+        const pauseBeforeNext = 300;
+
+        textTarget.textContent = '';
+
+        const typeLoop = () => {
+          const current = phrases[phraseIdx];
+          if (!isDeleting) {
+            textTarget.textContent = current.substring(0, charIdx + 1);
+            charIdx++;
+            if (charIdx === current.length) {
+              isDeleting = true;
+              window.setTimeout(typeLoop, holdTime);
+              return;
+            }
+            window.setTimeout(typeLoop, typeSpeed);
+          } else {
+            textTarget.textContent = current.substring(0, charIdx - 1);
+            charIdx--;
+            if (charIdx === 0) {
+              isDeleting = false;
+              phraseIdx = (phraseIdx + 1) % phrases.length;
+              window.setTimeout(typeLoop, pauseBeforeNext);
+              return;
+            }
+            window.setTimeout(typeLoop, deleteSpeed);
+          }
+        };
+
+        window.setTimeout(typeLoop, 400);
+      }
+    }
+  }
+
   const heroVisual = document.querySelector('.hero-visual');
   const heroMain = document.querySelector('[data-hero-image="main"]');
   const heroTop = document.querySelector('[data-hero-image="top"]');
