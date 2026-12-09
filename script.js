@@ -111,53 +111,50 @@
     revealItems.forEach((item) => item.classList.add('is-visible'));
   }
 
-  // --- HERO TYPEWRITER ANIMATION (Original timing, cursor, and loop) ---
-  const typewriterRoot = document.querySelector('#hero-typewriter, #hero-heading');
+  // --- HERO TYPEWRITER ANIMATION (The Social Agency inspired word-by-word typewriter) ---
+  const typewriterRoot = document.querySelector('#hero-typewriter');
   if (typewriterRoot) {
-    const textTarget = typewriterRoot.querySelector('#typewriter-text');
-    if (textTarget) {
-      const initialText = (textTarget.textContent || '').trim().toUpperCase();
-      const phrases = [initialText || 'WE TURN BEAUTY AND WELLNESS BRANDS INTO BOOKED OUT BUSINESSES.'];
+    const textTarget = typewriterRoot.querySelector('#typewriter-text') || typewriterRoot;
+    const phrases = [
+      'WE TURN BEAUTY AND WELLNESS BRANDS INTO BOOKED OUT BUSINESSES.'
+    ];
 
-      if (reducedMotion) {
-        textTarget.textContent = phrases[0];
-      } else {
-        let phraseIdx = 0;
-        let charIdx = 0;
-        let isDeleting = false;
-        const typeSpeed = 70;
-        const deleteSpeed = 25;
-        const holdTime = 1600;
-        const pauseBeforeNext = 300;
+    if (reducedMotion) {
+      textTarget.textContent = phrases[0];
+    } else {
+      let phraseIdx = 0;
+      let charIdx = 0;
+      let isDeleting = false;
+      const typeSpeed = 70;
+      const deleteSpeed = 25;
+      const holdTime = 1600;
+      const pauseBeforeNext = 300;
 
-        textTarget.textContent = '';
-
-        const typeLoop = () => {
-          const current = phrases[phraseIdx];
-          if (!isDeleting) {
-            textTarget.textContent = current.substring(0, charIdx + 1);
-            charIdx++;
-            if (charIdx === current.length) {
-              isDeleting = true;
-              window.setTimeout(typeLoop, holdTime);
-              return;
-            }
-            window.setTimeout(typeLoop, typeSpeed);
-          } else {
-            textTarget.textContent = current.substring(0, charIdx - 1);
-            charIdx--;
-            if (charIdx === 0) {
-              isDeleting = false;
-              phraseIdx = (phraseIdx + 1) % phrases.length;
-              window.setTimeout(typeLoop, pauseBeforeNext);
-              return;
-            }
-            window.setTimeout(typeLoop, deleteSpeed);
+      const typeLoop = () => {
+        const current = phrases[phraseIdx];
+        if (!isDeleting) {
+          textTarget.textContent = current.substring(0, charIdx + 1);
+          charIdx++;
+          if (charIdx === current.length) {
+            isDeleting = true;
+            window.setTimeout(typeLoop, holdTime);
+            return;
           }
-        };
+          window.setTimeout(typeLoop, typeSpeed);
+        } else {
+          textTarget.textContent = current.substring(0, charIdx - 1);
+          charIdx--;
+          if (charIdx === 0) {
+            isDeleting = false;
+            phraseIdx = (phraseIdx + 1) % phrases.length;
+            window.setTimeout(typeLoop, pauseBeforeNext);
+            return;
+          }
+          window.setTimeout(typeLoop, deleteSpeed);
+        }
+      };
 
-        window.setTimeout(typeLoop, 400);
-      }
+      window.setTimeout(typeLoop, 400);
     }
   }
 
@@ -674,7 +671,7 @@
 
     const startCityCycle = () => {
       if (cityTimer) clearInterval(cityTimer);
-      cityTimer = setInterval(nextCitySlide, 3500);
+      cityTimer = setInterval(nextCitySlide, 2400);
     };
 
     polaroidFrame.addEventListener('mouseenter', () => { isCityPaused = true; });
