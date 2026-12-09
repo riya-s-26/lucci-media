@@ -182,80 +182,6 @@
       }
     }
 
-    .reviews-section {
-      background: #FDFDFC;
-      border-top: 1px solid #D3D3D3;
-      border-bottom: 1px solid #D3D3D3;
-      color: #231F20;
-    }
-
-    .reviews-header {
-      margin-bottom: clamp(28px, 4vw, 44px);
-    }
-
-    .reviews-header .eyebrow {
-      margin: 0 0 10px;
-      text-transform: uppercase !important;
-    }
-
-    .reviews-header h2 {
-      margin: 0;
-    }
-
-    .reviews-list {
-      border-top: 1px solid #231F20;
-    }
-
-    .review-row {
-      display: grid;
-      grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
-      gap: 16px 40px;
-      padding: clamp(20px, 2.6vw, 30px) 0;
-      border-bottom: 1px solid rgba(35, 31, 32, 0.22);
-      align-items: start;
-    }
-
-    .review-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .review-name {
-      font-family: var(--label);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #231F20;
-      margin: 0;
-    }
-
-    .review-business {
-      font-family: var(--sans);
-      font-size: 13px;
-      font-weight: 500;
-      color: #545A6D;
-      margin: 0;
-      text-transform: none !important;
-    }
-
-    .review-quote {
-      margin: 0;
-      font-family: var(--sans);
-      font-size: 15px;
-      line-height: 1.7;
-      color: #231F20;
-      text-transform: none !important;
-    }
-
-    @media (max-width: 720px) {
-      .review-row {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
-    }
-
     @media (max-width: 960px) {
       .hm-what-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -753,70 +679,76 @@
       </div>
     </section>
 
-    <section class="reviews-section section-pad" id="love" aria-labelledby="reviews-title">
-      <div class="page-wrap">
-        <div class="reviews-header" data-reveal>
-          <p class="eyebrow">[ TESTIMONIALS ]</p>
-          <h2 id="reviews-title">CLIENT REVIEWS</h2>
+    <section class="tsa-testimonials-section" data-reveal id="love" aria-label="Client testimonials">
+      <div class="page-wrap tsa-testimonials-container" role="region" aria-roledescription="carousel"
+        aria-label="Client testimonials">
+
+        <!-- Top Right Index Counter -->
+        <div class="tsa-testimonials-counter" id="quote-status" aria-live="polite">.01/7</div>
+
+        <!-- Carousel Slides -->
+        <div class="tsa-testimonials-slider">
+          <!-- Slide 1 -->
+          <div class="tsa-testimonial-slide is-active" data-quote-slide>
+            <h3 class="tsa-testimonial-headline">STACY — Beyond Beauty Medspa</h3>
+            <p class="tsa-testimonial-quote">“Working with Lucci Media has truly been one of the best investments we’ve made in growing Beyond Beauty Medspa. Their creativity, consistency, and genuine dedication to our vision have helped elevate our brand, expand our reach, and turn social media visibility into real client growth and increased revenue. As we’ve grown into a seven-figure business, having a strong online presence has been an important part of our success. We’re so grateful to have Lucci Media be part of our journey and excited to continue growing together!”</p>
+            <div class="tsa-testimonial-signature">STACY, Beyond Beauty Medspa</div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="tsa-testimonial-slide" data-quote-slide hidden>
+            <h3 class="tsa-testimonial-headline">KAT — Kat Beauty Co</h3>
+            <p class="tsa-testimonial-quote">“Since partnering with Lucci Media, we’ve landed partnerships, sponsorships, brand deals, speaking engagements, and even gone viral with videos that brought in hundreds of bookings within hours. I no longer feel overwhelmed by social media because they handle everything from strategy, content, and execution so I can focus fully on my business and clients.”</p>
+            <div class="tsa-testimonial-signature">KAT, Kat Beauty Co</div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="tsa-testimonial-slide" data-quote-slide hidden>
+            <h3 class="tsa-testimonial-headline">VALERIE — V Aesthetics Co</h3>
+            <p class="tsa-testimonial-quote">“My name, my face, and my business are recognized in rooms I haven’t even walked into yet.”</p>
+            <div class="tsa-testimonial-signature">VALERIE, V Aesthetics Co</div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="tsa-testimonial-slide" data-quote-slide hidden>
+            <h3 class="tsa-testimonial-headline">SHERANNY — Brown Sugar Skin</h3>
+            <p class="tsa-testimonial-quote">“She didn’t just make things look pretty, she helped me see my vision more clearly and bring it to life with intention. If you’re serious about your brand and want to feel confident, aligned, and excited about what you’re building, Lex is the one.”</p>
+            <div class="tsa-testimonial-signature">SHERANNY, Brown Sugar Skin</div>
+          </div>
+          <!-- Slide 5 -->
+          <div class="tsa-testimonial-slide" data-quote-slide hidden>
+            <h3 class="tsa-testimonial-headline">ALYSSA — Dosed Rx</h3>
+            <p class="tsa-testimonial-quote">“It still feels like my voice- just with the Lucci Media high-end touch that they’re known for.”</p>
+            <div class="tsa-testimonial-signature">ALYSSA, Dosed Rx</div>
+          </div>
+          <!-- Slide 6 -->
+          <div class="tsa-testimonial-slide" data-quote-slide hidden>
+            <h3 class="tsa-testimonial-headline">CORETTA — Beyond Beauty Medspa</h3>
+            <p class="tsa-testimonial-quote">“Lucci media has transformed how we show up online at Beyond Beauty Med Spa. We’re more visible, our following has grown, and our content finally feels like us.”</p>
+            <div class="tsa-testimonial-signature">CORETTA, Beyond Beauty Medspa</div>
+          </div>
+          <!-- Slide 7 -->
+          <div class="tsa-testimonial-slide" data-quote-slide hidden>
+            <h3 class="tsa-testimonial-headline">BECCA — Aqua Salon</h3>
+            <p class="tsa-testimonial-quote">“Her devotion to uplifting women and their business is like no other and it truly shows in her work. You couldn’t want to invest in a more trustworthy, professional, intelligent person.”</p>
+            <div class="tsa-testimonial-signature">BECCA, Aqua Salon</div>
+          </div>
         </div>
 
-        <div class="reviews-list" data-reveal>
-          <article class="review-row">
-            <div class="review-meta">
-              <h3 class="review-name">STACY</h3>
-              <p class="review-business">Beyond Beauty Medspa</p>
-            </div>
-            <blockquote class="review-quote">“Working with Lucci Media has truly been one of the best investments we’ve made in growing Beyond Beauty Medspa. Their creativity, consistency, and genuine dedication to our vision have helped elevate our brand, expand our reach, and turn social media visibility into real client growth and increased revenue. As we’ve grown into a seven-figure business, having a strong online presence has been an important part of our success. We’re so grateful to have Lucci Media be part of our journey and excited to continue growing together!”</blockquote>
-          </article>
-
-          <article class="review-row">
-            <div class="review-meta">
-              <h3 class="review-name">KAT</h3>
-              <p class="review-business">Kat Beauty Co</p>
-            </div>
-            <blockquote class="review-quote">“Since partnering with Lucci Media, we’ve landed partnerships, sponsorships, brand deals, speaking engagements, and even gone viral with videos that brought in hundreds of bookings within hours. I no longer feel overwhelmed by social media because they handle everything from strategy, content, and execution so I can focus fully on my business and clients.”</blockquote>
-          </article>
-
-          <article class="review-row">
-            <div class="review-meta">
-              <h3 class="review-name">VALERIE</h3>
-              <p class="review-business">V Aesthetics Co</p>
-            </div>
-            <blockquote class="review-quote">“My name, my face, and my business are recognized in rooms I haven’t even walked into yet.”</blockquote>
-          </article>
-
-          <article class="review-row">
-            <div class="review-meta">
-              <h3 class="review-name">SHERANNY</h3>
-              <p class="review-business">Brown Sugar Skin</p>
-            </div>
-            <blockquote class="review-quote">“She didn’t just make things look pretty, she helped me see my vision more clearly and bring it to life with intention. If you’re serious about your brand and want to feel confident, aligned, and excited about what you’re building, Lex is the one.”</blockquote>
-          </article>
-
-          <article class="review-row">
-            <div class="review-meta">
-              <h3 class="review-name">ALYSSA</h3>
-              <p class="review-business">Dosed Rx</p>
-            </div>
-            <blockquote class="review-quote">“It still feels like my voice- just with the Lucci Media high-end touch that they’re known for.”</blockquote>
-          </article>
-
-          <article class="review-row">
-            <div class="review-meta">
-              <h3 class="review-name">CORETTA</h3>
-              <p class="review-business">Beyond Beauty Medspa</p>
-            </div>
-            <blockquote class="review-quote">“Lucci media has transformed how we show up online at Beyond Beauty Med Spa. We’re more visible, our following has grown, and our content finally feels like us.”</blockquote>
-          </article>
-
-          <article class="review-row">
-            <div class="review-meta">
-              <h3 class="review-name">BECCA</h3>
-              <p class="review-business">Aqua Salon</p>
-            </div>
-            <blockquote class="review-quote">“Her devotion to uplifting women and their business is like no other and it truly shows in her work. You couldn’t want to invest in a more trustworthy, professional, intelligent person.”</blockquote>
-          </article>
+        <!-- Bottom Controls Bar: Dots + Next Arrow -->
+        <div class="tsa-testimonials-controls">
+          <div class="tsa-testimonials-dots" role="tablist" aria-label="Select testimonial">
+            <button class="tsa-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Review 1" data-quote-dot></button>
+            <button class="tsa-dot" type="button" role="tab" aria-selected="false" aria-label="Review 2" data-quote-dot></button>
+            <button class="tsa-dot" type="button" role="tab" aria-selected="false" aria-label="Review 3" data-quote-dot></button>
+            <button class="tsa-dot" type="button" role="tab" aria-selected="false" aria-label="Review 4" data-quote-dot></button>
+            <button class="tsa-dot" type="button" role="tab" aria-selected="false" aria-label="Review 5" data-quote-dot></button>
+            <button class="tsa-dot" type="button" role="tab" aria-selected="false" aria-label="Review 6" data-quote-dot></button>
+            <button class="tsa-dot" type="button" role="tab" aria-selected="false" aria-label="Review 7" data-quote-dot></button>
+          </div>
+          <button class="tsa-testimonials-next" type="button" id="quote-next" data-quote-next aria-label="Next client review">
+            <span class="tsa-arrow-line"></span>
+            <span class="tsa-arrow-head">→</span>
+          </button>
         </div>
+
       </div>
     </section>
 
