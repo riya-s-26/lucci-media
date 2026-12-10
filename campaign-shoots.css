@@ -700,13 +700,22 @@
     padding-bottom: 2rem;
     border-bottom: 1px solid var(--csp-border);
   }
+  .csp-details-media img {
+    aspect-ratio: auto;
+    height: auto;
+    object-fit: contain;
+  }
   .csp-proof-card {
     grid-template-columns: 1fr;
   }
   .csp-proof-media {
-    height: 120px;
+    height: auto;
+    overflow: visible;
   }
   .csp-proof-media img {
-    height: 120px;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    object-fit: contain;
   }
 }
