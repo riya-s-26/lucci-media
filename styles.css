@@ -398,6 +398,10 @@ button {
   transition: background-color 0.18s ease, color 0.18s ease;
 }
 
+.desktop-nav .nav-dropdown-menu .nav-dropdown-link span {
+  text-transform: uppercase !important;
+}
+
 .desktop-nav .nav-dropdown-menu a::after,
 .desktop-nav .nav-dropdown-menu .nav-dropdown-link::after {
   display: none !important;
@@ -559,9 +563,10 @@ button {
   gap: 10px;
   min-height: 40px;
   padding: 8px 0;
-  font-family: var(--sans);
+  font-family: var(--label), "Lekton", "Courier New", monospace;
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 700;
+  text-transform: uppercase;
   color: #231F20;
   text-decoration: none;
   box-sizing: border-box;
@@ -569,6 +574,11 @@ button {
   cursor: pointer;
   pointer-events: auto;
   transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+.mobile-dropdown-menu a span,
+.mobile-dropdown-menu .mobile-dropdown-link span {
+  text-transform: uppercase !important;
 }
 
 .mobile-dropdown-menu a:hover,
