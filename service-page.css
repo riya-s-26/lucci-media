@@ -149,11 +149,11 @@
 .smm-hero-center img,
 .smm-hero-img-main {
   width: 100% !important;
-  height: 100% !important;
-  max-height: 540px;
-  aspect-ratio: 4 / 5 !important;
-  object-fit: cover !important;
-  object-position: center top !important;
+  height: auto !important;
+  max-height: 560px;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
   display: block !important;
   background: transparent !important;
 }
@@ -900,6 +900,18 @@
 }
 
 @media (max-width: 768px) {
+  .smm-container {
+    padding: 0 1.25rem;
+  }
+
+  .smm-hero-grid > *,
+  .smm-included-grid > *,
+  .smm-whofor-layout > *,
+  .smm-trio-grid > *,
+  .smm-invest-proof-grid > * {
+    min-width: 0;
+  }
+
   .smm-hero-section {
     padding: 2.5rem 0 3rem;
   }
@@ -917,7 +929,8 @@
 
   .smm-hero-center img,
   .smm-hero-img-main {
-    max-height: 420px;
+    max-height: none;
+    height: auto !important;
   }
 
   .smm-hero-right {
@@ -997,10 +1010,15 @@
   }
 
   .smm-cta-image-wrap img {
-    max-height: 240px;
+    max-height: none;
+    height: auto;
   }
 
   .smm-cta-black-box {
     padding: 3rem 1.5rem;
+  }
+
+  .service-page .site-footer {
+    padding-bottom: 76px;
   }
 }
