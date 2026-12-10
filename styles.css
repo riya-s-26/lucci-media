@@ -2854,7 +2854,9 @@ h2 em {
   .tsa-cta-banner-triad {
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
     text-align: center;
   }
 
@@ -2890,7 +2892,7 @@ h2 em {
   }
 
   .tsa-cta-banner-triad {
-    gap: 14px;
+    gap: clamp(26px, 7vw, 36px);
   }
 
   .tsa-triad-item {
