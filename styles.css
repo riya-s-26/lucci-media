@@ -2739,9 +2739,11 @@ h2 em {
 }
 
 .tsa-cta-banner-triad {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  display: flex;
+  flex-wrap: nowrap;
   align-items: center;
+  justify-content: center;
+  gap: clamp(32px, 5vw, 88px);
   width: 100%;
   margin-block: auto;
 }
@@ -2752,12 +2754,14 @@ h2 em {
   font-weight: 500;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  text-align: center;
+  white-space: nowrap;
   color: #FFFFFF;
   text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
 }
 
 .tsa-triad-left {
-  text-align: left;
+  text-align: center;
 }
 
 .tsa-triad-center {
@@ -2765,7 +2769,7 @@ h2 em {
 }
 
 .tsa-triad-right {
-  text-align: right;
+  text-align: center;
 }
 
 .tsa-cta-banner-action {
