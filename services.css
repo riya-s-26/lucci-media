@@ -123,6 +123,10 @@
   transition: background-color 0.25s ease;
 }
 
+.service-row > * {
+  min-width: 0;
+}
+
 .service-row:hover {
   background-color: rgba(0, 0, 0, 0.015);
 }
