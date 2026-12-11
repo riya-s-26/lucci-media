@@ -138,11 +138,34 @@
 .ts-hero-right {
   position: relative;
   width: 100%;
-  max-width: 360px;
-  aspect-ratio: 9 / 16;
-  justify-self: center;
+  max-width: 100%;
   padding: 0;
   margin: 0;
+}
+
+.ts-hero-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  align-items: start;
+}
+
+.ts-hero-photo-card {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--ts-border);
+  background-color: transparent;
+}
+
+.ts-hero-photo-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  border-radius: 10px;
 }
 
 .ts-hero-img-wrap {
@@ -694,6 +717,11 @@
 
   .ts-hero-right {
     margin: 0 auto;
+    max-width: 100%;
+  }
+
+  .ts-hero-photo-grid {
+    gap: 12px;
   }
 
   .ts-hero-img-wrap {
@@ -750,6 +778,11 @@
 
   .ts-hero-line {
     font-size: 0.9375rem;
+  }
+
+  .ts-hero-photo-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .ts-included-grid {

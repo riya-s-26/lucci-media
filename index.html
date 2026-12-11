@@ -66,15 +66,15 @@
 
     .hm-what-header {
       max-width: 680px;
-      margin-bottom: clamp(28px, 4vw, 44px);
+      margin-bottom: clamp(36px, 5vw, 60px);
     }
 
     .hm-what-header .eyebrow {
-      margin: 0 0 10px;
+      margin: 0 0 12px;
     }
 
     .hm-what-header h2 {
-      margin: 0 0 12px;
+      margin: 0 0 14px;
     }
 
     .hm-what-intro {
@@ -84,52 +84,106 @@
       line-height: 1.65;
     }
 
-    .hm-what-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
+    .hm-what-list {
+      border-top: 1px solid rgba(35, 31, 32, 0.16);
     }
 
-    .hm-what-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 26px 24px;
-      background: #FDFDFC;
-      border: 1px solid rgba(35, 31, 32, 0.14);
+    .hm-what-row {
+      display: grid;
+      grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+      align-items: center;
+      gap: clamp(18px, 3vw, 48px);
+      padding: clamp(24px, 3vw, 34px) 0;
+      border-bottom: 1px solid rgba(35, 31, 32, 0.16);
       text-decoration: none;
       color: #231F20;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      background: transparent;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
     }
 
-    .hm-what-card:hover {
-      border-color: #231F20;
-      transform: translateY(-2px);
+    .hm-what-row:hover {
+      background-color: rgba(35, 31, 32, 0.025);
+      border-bottom-color: rgba(35, 31, 32, 0.45);
+    }
+
+    .hm-what-left {
+      display: flex;
+      align-items: baseline;
+      gap: 18px;
+      min-width: 0;
+      text-align: left;
     }
 
     .hm-what-num {
       font-family: var(--label);
-      font-size: 11px;
+      font-size: 12px;
+      font-weight: 400;
       letter-spacing: 0.14em;
       color: #7A808B;
-      margin-bottom: 12px;
-      display: block;
+      flex-shrink: 0;
+      transition: color 0.25s ease;
     }
 
-    .hm-what-card h3 {
-      margin: 0 0 10px;
+    .hm-what-row:hover .hm-what-num {
+      color: #231F20;
+    }
+
+    .hm-what-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .hm-what-row h3 {
+      margin: 0;
       font-family: 'ShapiroWideRegular', 'Montserrat', sans-serif;
-      font-size: 15px;
+      font-size: clamp(1.15rem, 2.2vw, 2rem);
       font-weight: 400;
-      line-height: 1.3;
+      line-height: 1.15;
       letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #231F20;
+      overflow-wrap: break-word;
+      transition: transform 0.25s ease;
     }
 
-    .hm-what-card p {
-      margin: 0 0 18px;
+    .hm-what-row:hover h3 {
+      transform: translateX(4px);
+    }
+
+    .hm-what-arrow {
+      font-family: var(--label);
+      font-size: 1.15rem;
+      line-height: 1;
+      color: #231F20;
+      opacity: 0;
+      transform: translateX(-6px);
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .hm-what-row:hover .hm-what-arrow,
+    .hm-what-row:focus-visible .hm-what-arrow {
+      opacity: 1;
+      transform: translateX(4px);
+    }
+
+    .hm-what-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      min-width: 0;
+      text-align: left;
+    }
+
+    .hm-what-row p {
+      margin: 0;
       font-size: 14px;
       line-height: 1.6;
       color: #555555;
+      max-width: 460px;
     }
 
     .hm-what-more {
@@ -139,17 +193,17 @@
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: #231F20;
+      white-space: nowrap;
     }
 
     .hm-what-footer {
-      margin-top: 28px;
+      margin-top: 32px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding-top: 22px;
-      border-top: 1px solid #D3D3D3;
+      padding-top: 8px;
     }
 
     .hm-what-note {
@@ -163,28 +217,43 @@
     }
 
     #services .hm-what-intro,
-    #services .hm-what-card p,
+    #services .hm-what-row p,
     #services .hm-what-note,
     #services .hm-what-footer .button {
       text-transform: none !important;
     }
 
-
-    @media (max-width: 960px) {
-      .hm-what-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
     @media (max-width: 640px) {
-      .hm-what-grid {
+      .hm-what-row {
         grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 20px 0;
       }
-    }
 
-    @media (max-width: 960px) {
-      .hm-what-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+      .hm-what-left {
+        gap: 12px;
+      }
+
+      .hm-what-num {
+        font-size: 11px;
+      }
+
+      .hm-what-row h3 {
+        font-size: clamp(1rem, 4.4vw, 1.25rem);
+      }
+
+      .hm-what-arrow {
+        display: none;
+      }
+
+      .hm-what-right {
+        padding-left: 26px;
+      }
+
+      .hm-what-row p {
+        font-size: 13.5px;
+        line-height: 1.55;
+      }
     }
   </style>
 </head>
@@ -558,59 +627,89 @@
           <p class="hm-what-intro">Planned a month ahead, produced by our team, delivered on time. Every month.</p>
         </div>
 
-        <div class="hm-what-grid" data-reveal>
-          <a href="social-media-management-boston.html" class="hm-what-card">
-            <div>
+        <div class="hm-what-list" data-reveal>
+          <a href="social-media-management-boston.html" class="hm-what-row">
+            <div class="hm-what-left">
               <span class="hm-what-num">01</span>
-              <h3>SOCIAL MEDIA MANAGEMENT</h3>
+              <div class="hm-what-title-wrap">
+                <h3>SOCIAL MEDIA MANAGEMENT</h3>
+                <span class="hm-what-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+            <div class="hm-what-right">
               <p>Content, captions, scheduling, engagement and monthly reporting, handled.</p>
+              <span class="hm-what-more">EXPLORE SERVICE →</span>
             </div>
-            <span class="hm-what-more">EXPLORE SERVICE →</span>
           </a>
 
-          <a href="beauty-content-creation-boston.html" class="hm-what-card">
-            <div>
+          <a href="beauty-content-creation-boston.html" class="hm-what-row">
+            <div class="hm-what-left">
               <span class="hm-what-num">02</span>
-              <h3>TRENDING SOCIALS</h3>
+              <div class="hm-what-title-wrap">
+                <h3>TRENDING SOCIALS</h3>
+                <span class="hm-what-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+            <div class="hm-what-right">
               <p>On site content days that fill your feed for weeks.</p>
+              <span class="hm-what-more">EXPLORE SERVICE →</span>
             </div>
-            <span class="hm-what-more">EXPLORE SERVICE →</span>
           </a>
 
-          <a href="brand-photography-boston.html" class="hm-what-card">
-            <div>
+          <a href="brand-photography-boston.html" class="hm-what-row">
+            <div class="hm-what-left">
               <span class="hm-what-num">03</span>
-              <h3>BRAND PHOTOGRAPHY</h3>
+              <div class="hm-what-title-wrap">
+                <h3>BRAND PHOTOGRAPHY</h3>
+                <span class="hm-what-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+            <div class="hm-what-right">
               <p>A full image library for your feed, website and ads, shot at our studio.</p>
+              <span class="hm-what-more">EXPLORE SERVICE →</span>
             </div>
-            <span class="hm-what-more">EXPLORE SERVICE →</span>
           </a>
 
-          <a href="beauty-campaign-production.html" class="hm-what-card">
-            <div>
+          <a href="beauty-campaign-production.html" class="hm-what-row">
+            <div class="hm-what-left">
               <span class="hm-what-num">04</span>
-              <h3>CAMPAIGNS</h3>
+              <div class="hm-what-title-wrap">
+                <h3>CAMPAIGNS</h3>
+                <span class="hm-what-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+            <div class="hm-what-right">
               <p>Launch a service, a product or a promo with a full shoot and rollout.</p>
+              <span class="hm-what-more">EXPLORE SERVICE →</span>
             </div>
-            <span class="hm-what-more">EXPLORE SERVICE →</span>
           </a>
 
-          <a href="beauty-brand-identity-design.html" class="hm-what-card">
-            <div>
+          <a href="beauty-brand-identity-design.html" class="hm-what-row">
+            <div class="hm-what-left">
               <span class="hm-what-num">05</span>
-              <h3>BRAND IDENTITY</h3>
-              <p>Logos, typography and color built for how your brand actually shows up.</p>
+              <div class="hm-what-title-wrap">
+                <h3>BRAND IDENTITY</h3>
+                <span class="hm-what-arrow" aria-hidden="true">→</span>
+              </div>
             </div>
-            <span class="hm-what-more">EXPLORE SERVICE →</span>
+            <div class="hm-what-right">
+              <p>Logos, typography and color built for how your brand actually shows up.</p>
+              <span class="hm-what-more">EXPLORE SERVICE →</span>
+            </div>
           </a>
 
-          <a href="med-spa-website-design.html" class="hm-what-card">
-            <div>
+          <a href="med-spa-website-design.html" class="hm-what-row">
+            <div class="hm-what-left">
               <span class="hm-what-num">06</span>
-              <h3>WEBSITE DESIGN</h3>
-              <p>Custom sites built around your brand and your booking flow.</p>
+              <div class="hm-what-title-wrap">
+                <h3>WEBSITE DESIGN</h3>
+                <span class="hm-what-arrow" aria-hidden="true">→</span>
+              </div>
             </div>
-            <span class="hm-what-more">EXPLORE SERVICE →</span>
+            <div class="hm-what-right">
+              <p>Custom sites built around your brand and your booking flow.</p>
+              <span class="hm-what-more">EXPLORE SERVICE →</span>
+            </div>
           </a>
         </div>
 
