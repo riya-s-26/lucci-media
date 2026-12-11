@@ -781,8 +781,23 @@
   }
 
   .ts-hero-photo-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    align-items: start;
+  }
+
+  .ts-hero-photo-card {
+    border-radius: 8px;
+  }
+
+  .ts-hero-photo-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
   }
 
   .ts-included-grid {
