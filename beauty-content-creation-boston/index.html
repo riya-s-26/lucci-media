@@ -250,7 +250,7 @@
           <div class="ts-hero-right">
             <div class="ts-hero-photo-grid">
               <div class="ts-hero-photo-card">
-                <video autoplay muted loop playsinline preload="none" disablePictureInPicture width="540" height="960"
+                <video autoplay muted loop playsinline preload="metadata" disablePictureInPicture width="540" height="960"
                   poster="../assets/work/poster_02_fp.webp"
                   data-webm-desktop="../assets/services/opt/ts-fp-desktop.webm"
                   data-mp4-desktop="../assets/services/opt/ts-fp-desktop.mp4"
@@ -259,7 +259,7 @@
                   aria-label="Brow lamination full process client reel"></video>
               </div>
               <div class="ts-hero-photo-card">
-                <video autoplay muted loop playsinline preload="none" disablePictureInPicture width="540" height="960"
+                <video autoplay muted loop playsinline preload="metadata" disablePictureInPicture width="540" height="960"
                   poster="../assets/work/poster_15_interior_model_service.webp"
                   data-webm-desktop="../assets/services/opt/ts-interior-desktop.webm"
                   data-mp4-desktop="../assets/services/opt/ts-interior-desktop.mp4"
@@ -268,7 +268,7 @@
                   aria-label="Facial mornings interior model service reel"></video>
               </div>
               <div class="ts-hero-photo-card">
-                <video autoplay muted loop playsinline preload="none" disablePictureInPicture width="540" height="960"
+                <video autoplay muted loop playsinline preload="metadata" disablePictureInPicture width="540" height="960"
                   poster="../assets/work/poster_05_rf.webp"
                   data-webm-desktop="../assets/services/opt/ts-rf-desktop.webm"
                   data-mp4-desktop="../assets/services/opt/ts-rf-desktop.mp4"
@@ -277,6 +277,59 @@
                   aria-label="RF skin tightening consultation reel"></video>
               </div>
             </div>
+            <script>
+              (function () {
+                var vids = Array.prototype.slice.call(document.querySelectorAll('.ts-hero-photo-card video'));
+                if (!vids.length) return;
+                var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reducedMotion) return;
+
+                var isMobile = window.innerWidth <= 768;
+
+                function appendSource(v, src, type) {
+                  if (!src) return;
+                  var s = document.createElement('source');
+                  s.src = src;
+                  s.type = type;
+                  v.appendChild(s);
+                }
+
+                function initHeroVideo(v) {
+                  if (v.dataset.loaded === '1') return;
+                  v.dataset.loaded = '1';
+                  if (isMobile) {
+                    appendSource(v, v.dataset.mp4Mobile, 'video/mp4');
+                    appendSource(v, v.dataset.webmMobile, 'video/webm');
+                  } else {
+                    appendSource(v, v.dataset.webmDesktop, 'video/webm');
+                    appendSource(v, v.dataset.mp4Desktop, 'video/mp4');
+                  }
+                  v.preload = 'auto';
+                  v.muted = true;
+                  v.load();
+                  var p = v.play();
+                  if (p && typeof p.catch === 'function') p.catch(function () {});
+                }
+
+                vids.forEach(initHeroVideo);
+
+                if ('IntersectionObserver' in window) {
+                  var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                      var v = entry.target;
+                      if (entry.isIntersecting) {
+                        v.muted = true;
+                        var p = v.play();
+                        if (p && typeof p.catch === 'function') p.catch(function () {});
+                      } else if (!v.paused) {
+                        v.pause();
+                      }
+                    });
+                  }, { rootMargin: '250px 0px', threshold: 0.01 });
+                  vids.forEach(function (v) { io.observe(v); });
+                }
+              })();
+            </script>
           </div>
 
         </div>
@@ -601,72 +654,6 @@
         }
       });
     });
-  </script>
-  <script>
-    (function () {
-      var vids = Array.prototype.slice.call(document.querySelectorAll('.ts-hero-photo-card video'));
-      if (!vids.length) return;
-      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reducedMotion) return;
-
-      var isMobile = window.innerWidth <= 768;
-
-      function loadVideoSources(v) {
-        if (v.dataset.loaded === '1') return;
-        v.dataset.loaded = '1';
-        var webmSrc = isMobile ? v.dataset.webmMobile : v.dataset.webmDesktop;
-        var mp4Src = isMobile ? v.dataset.mp4Mobile : v.dataset.mp4Desktop;
-        if (webmSrc) {
-          var sWebm = document.createElement('source');
-          sWebm.src = webmSrc;
-          sWebm.type = 'video/webm';
-          v.appendChild(sWebm);
-        }
-        if (mp4Src) {
-          var sMp4 = document.createElement('source');
-          sMp4.src = mp4Src;
-          sMp4.type = 'video/mp4';
-          v.appendChild(sMp4);
-        }
-        v.preload = 'metadata';
-        v.load();
-      }
-
-      function tryPlay(v) {
-        loadVideoSources(v);
-        v.muted = true;
-        var p = v.play();
-        if (p && typeof p.catch === 'function') p.catch(function () {});
-      }
-
-      if ('IntersectionObserver' in window) {
-        var preloadObserver = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              loadVideoSources(entry.target);
-              preloadObserver.unobserve(entry.target);
-            }
-          });
-        }, { rootMargin: '250px 0px' });
-
-        var playObserver = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              tryPlay(entry.target);
-            } else if (!entry.target.paused) {
-              entry.target.pause();
-            }
-          });
-        }, { threshold: 0.15 });
-
-        vids.forEach(function (v) {
-          preloadObserver.observe(v);
-          playObserver.observe(v);
-        });
-      } else {
-        vids.forEach(tryPlay);
-      }
-    })();
   </script>
   <script src="/lucci-media/quiz-popup.js?v=every-page-popup-2" defer></script>
 </body>
