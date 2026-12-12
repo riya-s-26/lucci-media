@@ -340,61 +340,53 @@
     <!-- ====================================================================
          SECTION 4: FAQ ACCORDION
          ==================================================================== -->
-    <section class="wdp-faq-section" aria-label="Frequently Asked Questions">
-      <div class="wdp-wrap">
-        <div class="wdp-faq-card">
+    <section class="smm-faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="smm-container">
+        <div class="smm-faq-header">
+          <h2 id="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
+        </div>
 
-          <div class="wdp-faq-header">
-            <h2>FAQ</h2>
-          </div>
+        <div class="smm-faq-accordion" data-accordion>
 
-          <div class="wdp-faq-accordion">
-
-            <!-- Item 1 -->
-            <div class="wdp-faq-item">
-              <button class="wdp-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-1" id="wd-faq-q-1">
+          <div class="smm-faq-item">
+              <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-1" id="wd-faq-q-1">
                 <span>Q1. How many pages does my website need?</span>
-                <span class="wdp-faq-icon" aria-hidden="true">+</span>
+                <span class="smm-faq-icon" aria-hidden="true">+</span>
               </button>
-              <div class="wdp-faq-body" id="wd-faq-ans-1" role="region" aria-labelledby="wd-faq-q-1" hidden>
+              <div class="smm-faq-body" id="wd-faq-ans-1" role="region" aria-labelledby="wd-faq-q-1" hidden>
                 <p>We build one-page and multi-page sites. Most med spas and salons benefit from a page for each core service, since each one gives you another way to rank on Google.</p>
               </div>
             </div>
 
-            <!-- Item 2 -->
-            <div class="wdp-faq-item">
-              <button class="wdp-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-2" id="wd-faq-q-2">
+          <div class="smm-faq-item">
+              <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-2" id="wd-faq-q-2">
                 <span>Q2. Will my website show up on Google?</span>
-                <span class="wdp-faq-icon" aria-hidden="true">+</span>
+                <span class="smm-faq-icon" aria-hidden="true">+</span>
               </button>
-              <div class="wdp-faq-body" id="wd-faq-ans-2" role="region" aria-labelledby="wd-faq-q-2" hidden>
+              <div class="smm-faq-body" id="wd-faq-ans-2" role="region" aria-labelledby="wd-faq-q-2" hidden>
                 <p>Every site is built with on-page SEO from day one. For ongoing rankings, pair it with our Local SEO and Google Business Profile management.</p>
               </div>
             </div>
 
-            <!-- Item 3 -->
-            <div class="wdp-faq-item">
-              <button class="wdp-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-3" id="wd-faq-q-3">
+          <div class="smm-faq-item">
+              <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-3" id="wd-faq-q-3">
                 <span>Q3. Can you connect my booking software?</span>
-                <span class="wdp-faq-icon" aria-hidden="true">+</span>
+                <span class="smm-faq-icon" aria-hidden="true">+</span>
               </button>
-              <div class="wdp-faq-body" id="wd-faq-ans-3" role="region" aria-labelledby="wd-faq-q-3" hidden>
+              <div class="smm-faq-body" id="wd-faq-ans-3" role="region" aria-labelledby="wd-faq-q-3" hidden>
                 <p>Yes. We connect the booking platform you already use so clients can book straight from your site.</p>
               </div>
             </div>
 
-            <!-- Item 4 -->
-            <div class="wdp-faq-item">
-              <button class="wdp-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-4" id="wd-faq-q-4">
+          <div class="smm-faq-item">
+              <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="wd-faq-ans-4" id="wd-faq-q-4">
                 <span>Q4. Do I need a brand kit and photos before my website?</span>
-                <span class="wdp-faq-icon" aria-hidden="true">+</span>
+                <span class="smm-faq-icon" aria-hidden="true">+</span>
               </button>
-              <div class="wdp-faq-body" id="wd-faq-ans-4" role="region" aria-labelledby="wd-faq-q-4" hidden>
+              <div class="smm-faq-body" id="wd-faq-ans-4" role="region" aria-labelledby="wd-faq-q-4" hidden>
                 <p>Yes. Every website we build requires a finished brand kit and professional photography. They don't have to be created by us, but we offer both if you need them.</p>
               </div>
             </div>
-
-          </div>
 
         </div>
       </div>
@@ -470,11 +462,11 @@
   <!-- FAQ Accordion Interactive Script -->
   <script>
     document.addEventListener('DOMContentLoaded', function () {
-      var triggers = document.querySelectorAll('.wdp-faq-trigger');
+      var triggers = document.querySelectorAll('.smm-faq-trigger');
       triggers.forEach(function (trigger) {
         trigger.addEventListener('click', function () {
-          var item = this.closest('.wdp-faq-item');
-          var body = item.querySelector('.wdp-faq-body');
+          var item = this.closest('.smm-faq-item');
+          var body = item.querySelector('.smm-faq-body');
           var isExpanded = this.getAttribute('aria-expanded') === 'true';
 
           this.setAttribute('aria-expanded', !isExpanded);

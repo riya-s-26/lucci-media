@@ -356,61 +356,55 @@
     <!-- ====================================================================
          SECTION 5: FAQ ACCORDION
          ==================================================================== -->
-    <section class="csp-faq-section" aria-label="Frequently Asked Questions">
-      <div class="csp-wrap">
-
-        <div class="csp-faq-header">
-          <h2>FAQ</h2>
+    <section class="smm-faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="smm-container">
+        <div class="smm-faq-header">
+          <h2 id="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
         </div>
 
-        <div class="csp-faq-accordion">
+        <div class="smm-faq-accordion" data-accordion>
 
-          <!-- Item 1 -->
-          <div class="csp-faq-item">
-            <button class="csp-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-1" id="faq-q-1">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-1" id="faq-q-1">
               <span>Q1. What's the difference between a campaign and a brand photoshoot?</span>
-              <span class="csp-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="csp-faq-body" id="faq-ans-1" role="region" aria-labelledby="faq-q-1" hidden>
+            <div class="smm-faq-body" id="faq-ans-1" role="region" aria-labelledby="faq-q-1" hidden>
               <p>A brand shoot builds your everyday photo library. A campaign is built around one launch, one offer or one repositioning moment — designed to drive immediate awareness and conversions across social, paid ads, email and your website.</p>
             </div>
           </div>
 
-          <!-- Item 2 -->
-          <div class="csp-faq-item">
-            <button class="csp-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-2" id="faq-q-2">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-2" id="faq-q-2">
               <span>Q2. How far in advance should I book a campaign?</span>
-              <span class="csp-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="csp-faq-body" id="faq-ans-2" role="region" aria-labelledby="faq-q-2" hidden>
+            <div class="smm-faq-body" id="faq-ans-2" role="region" aria-labelledby="faq-q-2" hidden>
               <p>We recommend booking 6 to 8 weeks before your target launch date. That gives us time for strategy, casting, styling, location prep, production and the 21-day edit turnaround.</p>
             </div>
           </div>
 
-          <!-- Item 3 -->
-          <div class="csp-faq-item">
-            <button class="csp-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-3" id="faq-q-3">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-3" id="faq-q-3">
               <span>Q3. Do you write the scripts for the videos?</span>
-              <span class="csp-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="csp-faq-body" id="faq-ans-3" role="region" aria-labelledby="faq-q-3" hidden>
+            <div class="smm-faq-body" id="faq-ans-3" role="region" aria-labelledby="faq-q-3" hidden>
               <p>Yes. We write complete scripts for talking heads and brand films, including hooks, key talking points and calls to action. You approve everything before shoot day.</p>
             </div>
           </div>
 
-          <!-- Item 4 -->
-          <div class="csp-faq-item">
-            <button class="csp-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-4" id="faq-q-4">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-ans-4" id="faq-q-4">
               <span>Q4. Can you shoot at my med spa instead of the studio?</span>
-              <span class="csp-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="csp-faq-body" id="faq-ans-4" role="region" aria-labelledby="faq-q-4" hidden>
+            <div class="smm-faq-body" id="faq-ans-4" role="region" aria-labelledby="faq-q-4" hidden>
               <p>Yes. We can shoot at your location, at Social Haus (our in-house natural-light studio in Lawrence, MA), or a mix of both depending on your campaign concept.</p>
             </div>
           </div>
 
         </div>
-
       </div>
     </section>
 
@@ -484,11 +478,11 @@
   <!-- FAQ Accordion Interactive Script -->
   <script>
     document.addEventListener('DOMContentLoaded', function () {
-      var triggers = document.querySelectorAll('.csp-faq-trigger');
+      var triggers = document.querySelectorAll('.smm-faq-trigger');
       triggers.forEach(function (trigger) {
         trigger.addEventListener('click', function () {
-          var item = this.closest('.csp-faq-item');
-          var body = item.querySelector('.csp-faq-body');
+          var item = this.closest('.smm-faq-item');
+          var body = item.querySelector('.smm-faq-body');
           var isExpanded = this.getAttribute('aria-expanded') === 'true';
 
           this.setAttribute('aria-expanded', !isExpanded);

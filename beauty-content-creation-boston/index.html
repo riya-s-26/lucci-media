@@ -454,65 +454,60 @@
     <!-- ====================================================================
          SECTION 6: FREQUENTLY ASKED QUESTIONS (ACCORDION)
          ==================================================================== -->
-    <section class="ts-faq-section" id="faq" aria-labelledby="faq-title">
-      <div class="ts-container">
-        <div class="ts-faq-header">
+    <section class="smm-faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="smm-container">
+        <div class="smm-faq-header">
           <h2 id="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
         </div>
 
-        <div class="ts-faq-accordion" data-accordion>
-          
-          <!-- Q1 -->
-          <div class="ts-faq-item is-open">
-            <button class="ts-faq-trigger" type="button" aria-expanded="true">
+        <div class="smm-faq-accordion" data-accordion>
+
+          <div class="smm-faq-item is-open">
+            <button class="smm-faq-trigger" type="button" aria-expanded="true">
               <span>Q1. What is a content day?</span>
-              <span class="ts-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="ts-faq-body">
+            <div class="smm-faq-body">
               <p>A content day is a scheduled filming session at your business where we capture weeks of reels and photos in two or three hours.</p>
             </div>
           </div>
 
-          <!-- Q2 -->
-          <div class="ts-faq-item">
-            <button class="ts-faq-trigger" type="button" aria-expanded="false">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false">
               <span>Q2. How many reels do I get?</span>
-              <span class="ts-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="ts-faq-body" hidden>
+            <div class="smm-faq-body" hidden>
               <p>Between 6 and 12 edited reels, depending on your package.</p>
             </div>
           </div>
 
-          <!-- Q3 -->
-          <div class="ts-faq-item">
-            <button class="ts-faq-trigger" type="button" aria-expanded="false">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false">
               <span>Q3. Do I have to be on camera?</span>
-              <span class="ts-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="ts-faq-body" hidden>
+            <div class="smm-faq-body" hidden>
               <p>No. We can feature you, your team, your clients or just the treatment and results. We'll coach anyone who is on camera.</p>
             </div>
           </div>
 
-          <!-- Q4 -->
-          <div class="ts-faq-item">
-            <button class="ts-faq-trigger" type="button" aria-expanded="false">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false">
               <span>Q4. Can I book content days on a retainer?</span>
-              <span class="ts-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="ts-faq-body" hidden>
+            <div class="smm-faq-body" hidden>
               <p>Yes. A retainer locks in content days on a regular schedule, so you always have fresh reels ready to post.</p>
             </div>
           </div>
 
-          <!-- Q5 -->
-          <div class="ts-faq-item">
-            <button class="ts-faq-trigger" type="button" aria-expanded="false">
+          <div class="smm-faq-item">
+            <button class="smm-faq-trigger" type="button" aria-expanded="false">
               <span>Q5. What's the difference between this and social media management?</span>
-              <span class="ts-faq-icon" aria-hidden="true">+</span>
+              <span class="smm-faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="ts-faq-body" hidden>
+            <div class="smm-faq-body" hidden>
               <p>Trending Socials gives you the content and you post it. Management includes strategy, posting, engagement and reporting, so social is completely off your plate.</p>
             </div>
           </div>
@@ -581,10 +576,10 @@
 
   <!-- Interactive FAQ Accordion Script -->
   <script>
-    document.querySelectorAll('.ts-faq-trigger').forEach(trigger => {
+    document.querySelectorAll('.smm-faq-trigger').forEach(trigger => {
       trigger.addEventListener('click', () => {
-        const item = trigger.closest('.ts-faq-item');
-        const body = item.querySelector('.ts-faq-body');
+        const item = trigger.closest('.smm-faq-item');
+        const body = item.querySelector('.smm-faq-body');
         const isOpen = item.classList.contains('is-open');
 
         if (isOpen) {
