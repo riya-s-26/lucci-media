@@ -59,7 +59,7 @@
   display: grid;
   grid-template-columns: 1fr 1.15fr;
   gap: 3.5rem;
-  align-items: start;
+  align-items: end;
 }
 
 .ts-hero-left {
@@ -146,9 +146,9 @@
 .ts-hero-photo-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  gap: 12px;
   width: 100%;
-  align-items: start;
+  align-items: end;
 }
 
 .ts-hero-photo-card {
@@ -639,7 +639,7 @@
 .ts-cta-split {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  min-height: 440px;
+  align-items: stretch;
   width: 100%;
 }
 
@@ -651,12 +651,16 @@
   margin: 0;
   overflow: hidden;
   background-color: #231F20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .ts-cta-image-wrap img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
   object-position: center;
   display: block;
 }
