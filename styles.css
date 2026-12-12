@@ -2524,9 +2524,10 @@ h2 em {
 
 .tsa-testimonial-signature {
   font-family: var(--script);
-  font-size: clamp(28px, 3.4vw, 42px);
+  font-size: clamp(20px, 2.3vw, 28px);
   color: #231F20;
   letter-spacing: 0.02em;
+  text-transform: none !important;
   margin: 0 auto;
   display: inline-block;
   line-height: 1.2;
@@ -2587,7 +2588,7 @@ h2 em {
   }
 
   .tsa-testimonial-signature {
-    font-size: 26px;
+    font-size: 19px;
   }
 }
 
@@ -4844,6 +4845,11 @@ h2 em {
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(48px, 7vw, 100px);
+}
+
+.studio-layout.studio-layout--single {
+  grid-template-columns: 1fr;
+  max-width: 720px;
 }
 
 .studio-image.polaroid {
