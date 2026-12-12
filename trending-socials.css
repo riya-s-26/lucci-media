@@ -159,13 +159,18 @@
   background-color: transparent;
 }
 
-.ts-hero-photo-card img {
+.ts-hero-photo-card img,
+.ts-hero-photo-card video {
   width: 100%;
   height: auto;
   object-fit: contain;
   object-position: center;
   display: block;
   border-radius: 10px;
+}
+
+.ts-hero-photo-card video {
+  pointer-events: none;
 }
 
 .ts-hero-img-wrap {
@@ -796,7 +801,8 @@
     border-radius: 8px;
   }
 
-  .ts-hero-photo-card img {
+  .ts-hero-photo-card img,
+  .ts-hero-photo-card video {
     display: block;
     width: 100%;
     height: auto;

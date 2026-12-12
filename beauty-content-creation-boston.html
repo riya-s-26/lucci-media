@@ -261,17 +261,27 @@
             </div>
           </div>
 
-          <!-- Right Column: Trending Socials Photo Gallery -->
+          <!-- Right Column: Trending Socials Video Gallery -->
           <div class="ts-hero-right">
             <div class="ts-hero-photo-grid">
               <div class="ts-hero-photo-card">
-                <img src="assets/services/ts-gallery-1-before.webp" alt="Beauty model close-up before photo" width="339" height="606" loading="eager" decoding="async" />
+                <video autoplay muted loop playsinline preload="auto" disablePictureInPicture poster="assets/work/poster_02_fp.webp" aria-label="Brow lamination full process client reel">
+                  <source src="assets/work/reel_02_fp.mp4" type="video/mp4">
+                  <source src="assets/services/ts-video-fp.mov" type="video/quicktime">
+                </video>
               </div>
               <div class="ts-hero-photo-card">
-                <img src="assets/services/ts-gallery-2-facial.webp" alt="Facial treatment skincare session" width="339" height="605" loading="eager" decoding="async" />
+                <video autoplay muted loop playsinline preload="auto" disablePictureInPicture poster="assets/work/poster_15_interior_model_service.webp" aria-label="Facial mornings interior model service reel">
+                  <source src="assets/services/ts-video-interior.MOV" type="video/mp4">
+                  <source src="assets/services/ts-video-interior.MOV" type="video/quicktime">
+                  <source src="assets/work/reel_15_interior_model_service.mp4" type="video/mp4">
+                </video>
               </div>
               <div class="ts-hero-photo-card">
-                <img src="assets/services/ts-gallery-3-provider.webp" alt="Beauty professional in black scrubs speaking on camera" width="339" height="587" loading="eager" decoding="async" />
+                <video autoplay muted loop playsinline preload="auto" disablePictureInPicture poster="assets/work/poster_05_rf.webp" aria-label="RF skin tightening consultation reel">
+                  <source src="https://www.dropbox.com/scl/fo/c370vbvp60hy8f0wbepg4/ACpMYXoDqSe_xKAHjeQ_7mo/RF.mp4?rlkey=vio834pqtzp5njdkxgbdy3zgv&amp;st=bn01u6g9&amp;raw=1" type="video/mp4">
+                  <source src="assets/work/reel_05_rf.mp4" type="video/mp4">
+                </video>
               </div>
             </div>
           </div>
@@ -619,6 +629,27 @@
         }
       });
     });
+  </script>
+  <script>
+    (function () {
+      var vids = document.querySelectorAll('.ts-hero-photo-card video');
+      if (!vids.length) return;
+      function tryPlay(v) {
+        v.muted = true;
+        var p = v.play();
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      }
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) tryPlay(entry.target);
+          });
+        }, { threshold: 0.15 });
+        vids.forEach(function (v) { io.observe(v); tryPlay(v); });
+      } else {
+        vids.forEach(tryPlay);
+      }
+    })();
   </script>
   <script src="/lucci-media/quiz-popup.js?v=every-page-popup-2" defer></script>
 </body>
