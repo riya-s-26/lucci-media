@@ -171,6 +171,8 @@
 
 .ts-hero-photo-card video {
   pointer-events: none;
+  aspect-ratio: 9 / 16;
+  background-color: #111111;
 }
 
 .ts-hero-img-wrap {
