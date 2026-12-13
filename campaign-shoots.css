@@ -174,16 +174,19 @@
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
 }
 
-.csp-hero-media img {
+.csp-hero-media img,
+.csp-hero-media video {
   width: 100%;
   height: auto;
   aspect-ratio: 540 / 380;
   object-fit: cover;
+  object-position: center;
   display: block;
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.csp-hero-media:hover img {
+.csp-hero-media:hover img,
+.csp-hero-media:hover video {
   transform: scale(1.02);
 }
 
