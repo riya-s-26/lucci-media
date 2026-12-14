@@ -168,6 +168,8 @@
 .csp-hero-media {
   position: relative;
   width: 100%;
+  max-width: 480px;
+  justify-self: center;
   background-color: #F1F1ED;
   border: 1px solid var(--csp-border);
   overflow: hidden;
@@ -178,8 +180,8 @@
 .csp-hero-media video {
   width: 100%;
   height: auto;
-  aspect-ratio: 540 / 380;
-  object-fit: cover;
+  aspect-ratio: 682 / 1024;
+  object-fit: contain;
   object-position: center;
   display: block;
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
