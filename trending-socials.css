@@ -358,10 +358,22 @@
   margin: 0 0 0.85rem 0;
 }
 
+.ts-middle-content > .ts-sub-heading:first-of-type {
+  font-family: 'ShapiroWideRegular', 'Montserrat', sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.7;
+  margin: 0 0 1.25rem 0;
+}
+
 .ts-whofor-body {
   font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
   font-size: 0.875rem;
+  font-weight: 400;
   line-height: 1.65;
+  letter-spacing: normal;
   color: var(--ts-body);
   margin: 0 0 1.75rem 0;
 }
@@ -789,6 +801,10 @@
 
   .ts-hero-line {
     font-size: 0.9375rem;
+  }
+
+  .ts-middle-content > .ts-sub-heading:first-of-type {
+    line-height: 1.65;
   }
 
   .ts-hero-photo-grid {
