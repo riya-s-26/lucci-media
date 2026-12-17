@@ -93,6 +93,13 @@ var LINKS = {
   instagram: "https://www.instagram.com/luccimedia/",                 // shop page (templates + guides)
   leadEndpoint: ""                   // Mailchimp embedded-form action URL (Audience > Signup forms > Embedded forms). Empty = quiz leads are not saved yet.
 };
+var SHOP_PRODUCTS = {
+  injectors: "https://stan.store/Luccimedia/p/get-the-injectors-templates-now",
+  estheticians: "https://stan.store/Luccimedia/p/get-the-esthetician-templates-now",
+  workbook: "https://stan.store/Luccimedia/p/build-your-brand-world",
+  contentDayKit: "https://stan.store/Luccimedia/p/the-content-day-kit",
+  bundle: "https://stan.store/Luccimedia/p/brand-world--content-day-kit"
+};
 /* ===== Results. proof = real results only, never client names. ===== */
 var RESULTS = {
   smm: {
@@ -341,9 +348,29 @@ function answerText(id){
   return "";
 }
 
+function templateShopUrl(){
+  var t = answerIndex("type");
+  if (t === 0) return SHOP_PRODUCTS.injectors;
+  if (t === 1) return SHOP_PRODUCTS.estheticians;
+  return LINKS.shop;
+}
+
+function diyShopUrl(){
+  var pain = answerIndex("pain");
+  var time = answerIndex("time");
+  if (pain === 5) return SHOP_PRODUCTS.workbook;
+  if (pain === 0 || time === 1) return SHOP_PRODUCTS.contentDayKit;
+  if (pain === 6) return SHOP_PRODUCTS.bundle;
+  return templateShopUrl();
+}
+
 function link(r){
-  if (r.href === "shop") return LINKS.shop;
+  if (r.href === "shop") return diyShopUrl();
   return LINKS.inquire;
+}
+
+function extAttrs(url){
+  return url.indexOf("https://") === 0 ? ' target="_blank" rel="noopener noreferrer"' : '';
 }
 
 /* Quiz leads are sent to Mailchimp (see LINKS.leadEndpoint). Buttons send people to Lex's HoneyBook inquiry link. */
@@ -384,12 +411,14 @@ function card(k, why){
     '<p class="sub">' + esc(r.headline) + '</p>' + (why ? '<p class="why">' + esc(why) + '</p>' : '') +
     '<ul>' + r.lines.map(function(l){ return '<li>' + esc(l) + '</li>'; }).join("") + '</ul>';
   if (r.proof && r.proof.length) h += '<div class="proof"><span class="lab">[ RESULTS ]</span>' + r.proof.map(function(p){ return '<p>' + esc(p) + '</p>'; }).join("") + '</div>';
+  var ctaUrl = link(r);
+  var tplUrl = templateShopUrl();
   h += '<div class="price"><span class="lab">[ INVESTMENT ]</span><b>' + esc(r.price) + '</b><span>' + esc(r.terms) + '</span></div>' +
     (isReady(k)
-      ? '<div class="ctas"><a class="btn" href="' + esc(link(r)) + '">' + esc(r.cta) + ' →</a></div>'
+      ? '<div class="ctas"><a class="btn" href="' + esc(ctaUrl) + '"' + extAttrs(ctaUrl) + '>' + esc(r.cta) + ' →</a></div>'
       : '<div class="notyet"><span class="lab">[ WHEN YOU\'RE READY ]</span>' +
         '<p>We take inquiries from brands ready to book in the next 3 months with this investment set aside. You\'re on our list, so we\'ll send you tips and openings until then.</p>' +
-        '<div class="ctas"><a class="btn ghost" href="' + esc(LINKS.shop) + '">Shop the templates</a>' +
+        '<div class="ctas"><a class="btn ghost" href="' + esc(tplUrl) + '"' + extAttrs(tplUrl) + '>Shop the templates</a>' +
         '<a class="btn ghost" href="' + esc(LINKS.instagram) + '" target="_blank" rel="noopener">Follow @luccimedia</a></div></div>') +
     '</div>';
   return h;
@@ -424,7 +453,8 @@ function result(){
     html += '</div>';
   }
   if (matches.indexOf("diy") < 0) {
-    html += '<a class="diy" href="' + esc(LINKS.shop) + '"><span class="lab">[ RATHER DO IT YOURSELF? ]</span>' +
+    var altDiyUrl = templateShopUrl();
+    html += '<a class="diy" href="' + esc(altDiyUrl) + '"' + extAttrs(altDiyUrl) + '><span class="lab">[ RATHER DO IT YOURSELF? ]</span>' +
       '<span>Canva story templates for your specialty ($90) and guides from $77. Instant download. →</span></a>';
   }
   html += '<div class="again"><button class="btn ghost" id="again">Retake the quiz</button></div></section>';
