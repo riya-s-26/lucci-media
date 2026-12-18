@@ -587,21 +587,31 @@
         const formData = new FormData(form);
         let leadTracked = false;
 
+        // Use production Hostinger PHP endpoint when served from GitHub Pages (which cannot execute PHP)
+        const inquiryEndpoint = (window.location.hostname === 'riya-s-26.github.io')
+          ? 'https://luccimedia.com/submit-inquiry.php'
+          : 'submit-inquiry.php';
+
+        // Remove any previous submit error message
+        const existingSubmitErr = form.querySelector('.inquiry-submit-error');
+        if (existingSubmitErr) existingSubmitErr.remove();
+
         // Send via AJAX to submit-inquiry.php
-        fetch('submit-inquiry.php', {
+        fetch(inquiryEndpoint, {
           method: 'POST',
-          body: formData
+          body: formData,
+          headers: { 'Accept': 'application/json' }
         })
         .then(function (res) {
-          if (!res.ok) {
-            throw new Error('HTTP ' + res.status);
-          }
-          return res.json();
+          return res.json().catch(function () { return null; }).then(function (data) {
+            if (!res.ok || !data || data.success !== true) {
+              const msg = (data && (data.error || data.message)) || 'We could not send your inquiry right now. Please try again or email us directly at lex@luccimedia.com.';
+              throw new Error(msg);
+            }
+            return data;
+          });
         })
-        .then(function (data) {
-          if (!data || data.success !== true) {
-            throw new Error((data && data.message) || 'Inquiry submission failed');
-          }
+        .then(function () {
           if (!leadTracked && typeof window.fbq === 'function') {
             leadTracked = true;
             window.fbq('track', 'Lead');
@@ -609,28 +619,15 @@
           showConfirmation();
         })
         .catch(function (err) {
-          // Graceful fallback (e.g. if run on static host without PHP active)
-          try {
-            const backupEntries = JSON.parse(localStorage.getItem('lucci_inquiries') || '[]');
-            const entry = {};
-            formData.forEach(function (value, key) {
-              const normalizedKey = key.endsWith('[]') ? key.slice(0, -2) : key;
-              if (key.endsWith('[]')) {
-                if (!Array.isArray(entry[normalizedKey])) {
-                  entry[normalizedKey] = [];
-                }
-                entry[normalizedKey].push(value);
-              } else {
-                entry[normalizedKey] = value;
-              }
-            });
-            entry.timestamp = new Date().toISOString();
-            backupEntries.push(entry);
-            localStorage.setItem('lucci_inquiries', JSON.stringify(backupEntries));
-          } catch (e) {
-            console.warn('LocalStorage backup:', e);
-          }
-          showConfirmation();
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalText;
+          const errBox = document.createElement('p');
+          errBox.className = 'field-error-msg inquiry-submit-error';
+          errBox.setAttribute('role', 'alert');
+          errBox.style.marginTop = '12px';
+          errBox.textContent = (err && err.message) ? err.message : 'We could not send your inquiry right now. Please try again or email us directly at lex@luccimedia.com.';
+          submitBtn.insertAdjacentElement('afterend', errBox);
+          errBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         });
 
         function showConfirmation() {

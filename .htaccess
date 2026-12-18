@@ -1,3 +1,22 @@
+# --- Lucci Media: block inquiry logs and sensitive files from public download ---
+<FilesMatch "^(inquiries_log.*\.(json|bak|txt)|inquiries_private\.log|\.env|\.htaccess)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Deny private log folder if it ever has to live inside public_html
+  RewriteRule ^lucci_private/ - [F,L]
+  # Deny access to .git metadata
+  RewriteRule (^|/)\.git(/|$) - [F,L]
+</IfModule>
+# --- end ---
+
 <IfModule mod_headers.c>
   <FilesMatch "\.(otf|ttf|woff|woff2|eot)$">
     Header set Access-Control-Allow-Origin "*"
@@ -16,4 +35,3 @@
   RewriteCond %{REQUEST_FILENAME}.html -f
   RewriteRule ^(.*)$ $1.html [L]
 </IfModule>
-
