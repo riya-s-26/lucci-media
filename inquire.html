@@ -585,6 +585,7 @@
         submitBtn.innerHTML = 'SENDING...';
 
         const formData = new FormData(form);
+        let leadTracked = false;
 
         // Send via AJAX to submit-inquiry.php
         fetch('submit-inquiry.php', {
@@ -592,9 +593,19 @@
           body: formData
         })
         .then(function (res) {
-          return res.json().catch(function () { return { success: true }; });
+          if (!res.ok) {
+            throw new Error('HTTP ' + res.status);
+          }
+          return res.json();
         })
         .then(function (data) {
+          if (!data || data.success !== true) {
+            throw new Error((data && data.message) || 'Inquiry submission failed');
+          }
+          if (!leadTracked && typeof window.fbq === 'function') {
+            leadTracked = true;
+            window.fbq('track', 'Lead');
+          }
           showConfirmation();
         })
         .catch(function (err) {

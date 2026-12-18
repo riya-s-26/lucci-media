@@ -822,6 +822,21 @@
     }
   }
 
+  if (!window.__lucciContactPixelInit) {
+    window.__lucciContactPixelInit = true;
+    document.addEventListener('click', (e) => {
+      const target = e.target && e.target.closest
+        ? e.target.closest('a[href*="inquire.html"], a[href*="#inquire"], a[href*="hbportal.co"]')
+        : null;
+      if (!target) return;
+      try {
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'Contact', { content_name: 'Website Inquiry CTA' });
+        }
+      } catch (err) {}
+    });
+  }
+
   const year = document.querySelector('#year');
   if (year) year.textContent = String(new Date().getFullYear());
 })();

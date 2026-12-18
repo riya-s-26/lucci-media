@@ -593,6 +593,25 @@
       }
     });
 
+    if (!window.__lucciShopCheckoutInit) {
+      window.__lucciShopCheckoutInit = true;
+      document.addEventListener('click', function (e) {
+        var link = e.target && e.target.closest ? e.target.closest('a[href*="stan.store"]') : null;
+        if (!link) return;
+        var card = link.closest('.shop-card');
+        var titleEl = card ? card.querySelector('.shop-card-title') : null;
+        var productName = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : link.textContent.replace(/\s+/g, ' ').trim();
+        try {
+          if (typeof window.fbq === 'function') {
+            window.fbq('track', 'InitiateCheckout', {
+              content_name: productName,
+              content_category: 'Digital Products'
+            });
+          }
+        } catch (err) {}
+      });
+    }
+
     document.querySelectorAll('.shop-faq-trigger').forEach(function (trigger) {
       trigger.addEventListener('click', function () {
         var item = trigger.closest('.shop-faq-item');

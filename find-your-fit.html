@@ -72,6 +72,23 @@ h2{font-size:clamp(20px,4.2vw,30px)}
 @keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.fade{animation:none}.bar i{transition:none}}
 </style>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1985395006178197');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1985395006178197&ev=PageView&noscript=1"
+  alt="" /></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 <body>
 <div class="lq">
@@ -265,15 +282,29 @@ var MAX_MATCHES = 3;
 var ORDER = ["smm","ts","photo","campaign","identity","web","google","diy"];
 var answers = [];
 var lead = null;
+var navTimer = null;
+var quizStartTracked = false;
+var quizRegTracked = false;
 var view = document.getElementById("view");
 var bar = document.getElementById("bar");
 var step = document.getElementById("step");
 var TOTAL = QUESTIONS.length + 1;
 
+function trackMeta(eventName, params){
+  try {
+    if (typeof window.fbq === "function") {
+      window.fbq("track", eventName, params || {});
+    }
+  } catch (e) {}
+}
+
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 
 function intro(){
+  if (navTimer) { clearTimeout(navTimer); navTimer = null; }
   answers = []; lead = null;
+  quizStartTracked = false;
+  quizRegTracked = false;
   bar.style.width = "0";
   step.textContent = "[ FIND YOUR FIT ]";
   view.innerHTML =
@@ -281,10 +312,17 @@ function intro(){
     '<h1 style="margin-top:12px">Which Lucci service fits your business?</h1>' +
     '<p>Tell us where your business is right now. We\'ll point you to the services that fit, with the price up front.</p>' +
     '<button class="btn" id="go">Start the quiz</button></section>';
-  document.getElementById("go").onclick = function(){ show(0); };
+  document.getElementById("go").onclick = function(){
+    if (!quizStartTracked) {
+      quizStartTracked = true;
+      trackMeta("ViewContent", { content_name: "Find Your Fit Quiz", content_category: "Quiz" });
+    }
+    show(0);
+  };
 }
 
 function show(n){
+  if (navTimer) { clearTimeout(navTimer); navTimer = null; }
   var q = QUESTIONS[n];
   bar.style.width = (n / TOTAL * 100) + "%";
   step.textContent = "[ " + (n + 1) + " / " + QUESTIONS.length + " ]";
@@ -296,9 +334,10 @@ function show(n){
   view.innerHTML = html;
   view.querySelectorAll(".opt").forEach(function(b){
     b.onclick = function(){
+      if (navTimer) { clearTimeout(navTimer); navTimer = null; }
       answers[n] = +b.dataset.k;
       b.classList.add("on");
-      setTimeout(function(){ n + 1 < QUESTIONS.length ? show(n + 1) : leadStep(); }, 180);
+      navTimer = setTimeout(function(){ navTimer = null; n + 1 < QUESTIONS.length ? show(n + 1) : leadStep(); }, 180);
     };
   });
   document.getElementById("back").onclick = function(){ show(n - 1); };
@@ -329,6 +368,10 @@ function leadStep(){
     if (!d.business) { err.textContent = "Add your business name."; err.hidden = false; f.business.focus(); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { err.textContent = "Add a valid email."; err.hidden = false; f.email.focus(); return; }
     lead = d;
+    if (!quizRegTracked) {
+      quizRegTracked = true;
+      trackMeta("CompleteRegistration", { content_name: "Find Your Fit Quiz Results", content_category: "Quiz Registration" });
+    }
     result();
   };
   window.scrollTo({top: 0, behavior: "smooth"});
@@ -425,8 +468,13 @@ function card(k, why){
 }
 
 function result(){
+  if (navTimer) { clearTimeout(navTimer); navTimer = null; }
   var s = scores();
-  var ranked = ORDER.slice().sort(function(a, b){ return s[b] - s[a] || ORDER.indexOf(a) - ORDER.indexOf(b); });
+  var bIdx = answerIndex("budget");
+  var pool = (bIdx === 1 || bIdx === 2) && ORDER.some(function(k){ return k !== "diy" && s[k] > 0; })
+    ? ORDER.filter(function(k){ return k !== "diy"; })
+    : ORDER.slice();
+  var ranked = pool.sort(function(a, b){ return s[b] - s[a] || ORDER.indexOf(a) - ORDER.indexOf(b); });
   var top = s[ranked[0]];
   var matches = ranked.filter(function(k){ return s[k] > 0 && s[k] >= top - MATCH_GAP; }).slice(0, MAX_MATCHES);
   if (!matches.length) matches = [ranked[0]];
@@ -461,6 +509,15 @@ function result(){
   view.innerHTML = html;
   document.getElementById("again").onclick = intro;
   window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+if (!window.__lucciQuizContactInit) {
+  window.__lucciQuizContactInit = true;
+  document.addEventListener("click", function (e) {
+    var linkEl = e.target && e.target.closest ? e.target.closest('a[href*="hbportal.co"], a[href*="inquire.html"]') : null;
+    if (!linkEl) return;
+    trackMeta("Contact", { content_name: "Website Inquiry CTA" });
+  });
 }
 
 intro();
